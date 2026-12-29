@@ -1,6 +1,6 @@
 {
  "versao": 1,
- "gerado_em": "2026-12-28T23:54:34Z",
+ "gerado_em": "2026-12-29T00:53:58Z",
  "pregao": "2026-12-28",
  "resumo": {
   "monitorados": 105,
@@ -19,7 +19,7 @@
    "min_52s": 1.23,
    "max_52s": 18.88,
    "dist_min_52s": 1022.0,
-   "rsi14": 55.2,
+   "rsi14": 55.3,
    "pl": null,
    "regras": [
     {
@@ -61,7 +61,7 @@
    "min_52s": 5.34,
    "max_52s": 20.48,
    "dist_min_52s": 3.0,
-   "rsi14": 46.3,
+   "rsi14": 46.4,
    "pl": 4,
    "regras": [
     {
@@ -111,7 +111,7 @@
    "min_52s": 8.27,
    "max_52s": 20.16,
    "dist_min_52s": 0.6,
-   "rsi14": 24.7,
+   "rsi14": 24.6,
    "pl": 4.8,
    "regras": [
     {
@@ -128,7 +128,7 @@
     },
     {
      "id": "rsi_baixo",
-     "texto": "RSI 14 em 24,7"
+     "texto": "RSI 14 em 24,6"
     },
     {
      "id": "abaixo_da_media",
@@ -169,7 +169,7 @@
    "min_52s": 3.71,
    "max_52s": 11.15,
    "dist_min_52s": 4.3,
-   "rsi14": 36.2,
+   "rsi14": 36.1,
    "pl": null,
    "regras": [
     {
@@ -193,16 +193,16 @@
    "desde": "2026-11-26",
    "noticias": [
     {
-     "titulo": "Natura (NATU3)",
-     "fonte": "trademap.com.br",
-     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBlRllzQnFIaW4wYnRMaVlsRVBxYWM1NHdJYWYyd1VsclRneU9MaGlJRllBeU9tRE9Gd1poSU5xSFN3d19iS3BFdk9lUndVd2w2d2N0VzJNQ2p2Z3h5Y0JvUDdxSVpfWlJzdWc?oc=5",
-     "data": "2026-12-23T22:25:05Z"
-    },
-    {
      "titulo": "NATU3, PCAR3 e RAIZ4: três ações diante de planos de transformação",
      "fonte": "Acionista.com.br",
      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNMnUwaXBHZ2hlMG8wTS1BeWUxWm5xV1k1UklVR1NrcWVoX2Z2NVk3TXE4NU1kZUJ4WTJ0MlhfNTJqaG1KaGpZNE9Hc2RnZzlKTl9XSXMzYnNYaUpMdVoxVy11U24xNkF2Vlk0NEVONk1yUHFtUTFrMHdiZFFqSzV6VzREM0FJMS1ZbEhEeFcteTJXY2dt?oc=5",
      "data": "2026-12-23T08:00:00Z"
+    },
+    {
+     "titulo": "Bolsa opera em queda: confira os destaques do pregão (28/12/2026, 12:25:00)",
+     "fonte": "TradeMap",
+     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5IVmtCelRZcnRuM3hYZUFHcWZ6RlZXTklGdjVGWFZXQjNxcXpISTFlOTNrS0JBOTVTNmNHcWZWQUJUS2RKZ3AyV3dhT1BvVUtVMFNpVWotTUo?oc=5",
+     "data": "2026-12-28T15:25:00Z"
     },
     {
      "titulo": "JBS (JBSS32), Banco do Brasil (BBAS3) e Natura (NATU3) divulgam balanços; veja o que esperar",
@@ -223,7 +223,7 @@
    "min_52s": 3.95,
    "max_52s": 16.68,
    "dist_min_52s": 24.6,
-   "rsi14": 36.5,
+   "rsi14": 36.4,
    "pl": null,
    "regras": [
     {
@@ -247,6 +247,12 @@
    "desde": "2026-12-28",
    "noticias": [
     {
+     "titulo": "Hapvida (HAPV3)",
+     "fonte": "trademap.com.br",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9ocmM4QlpIY1JOUVFMR041TFZFUm52Y1ZnVUdSYjM4RWE5cFR1VU9DT25qVXYxRGowVXJHU1k4cTFCdl83SGVwXzBVbkRpay1uRXcyV1VGVTFZaEpNSUZTUlJhX3FvVXU3Mnc?oc=5",
+     "data": "2026-12-23T22:37:32Z"
+    },
+    {
      "titulo": "Hapvida (HAPV3) pode subir 64%? BB vê espaço no preço-alvo, mas faz um alerta",
      "fonte": "Acionista.com.br",
      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPUGhfTGNRNWN6STZyWXE3V2xLQk90S1NZNF94TmhadHprREIzQ0M4ZWswb3cxZmtIV29maHJHUkhUbWFZbEEwa1dzX3ZQZzIzSGtDRzgwUE5RYjJsclJ4dnFnTGlBS2dsREVTdUEtRm95R01kUzBnY255Z0NFMm1ZVURjSTI3MmM2dXluZjQ1QW9vaXVvX0lkX0RmakRRRFU?oc=5",
@@ -257,12 +263,6 @@
      "fonte": "Visno Invest",
      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNeDZiWEhBeEZGTkRISHBtOUhQcGZTZjM0SUNvaGl0LWJFeTRpaDhrSWR6WGRLTzh6cXZ6U2lXTk1YRTdELWFvM1k3YUVibTJod2NuQ1V0M2dIRTNOWFFfTmVMT3FIUU1scnU5QTlPX2tINlBKRzJnUEZ0LU9FbDNqeExFY3JrdmIxSTY0cUhJaUlJT2pUbVhV?oc=5",
      "data": "2026-12-22T18:40:48Z"
-    },
-    {
-     "titulo": "VAMO3 avança 6,2% e HAPV3 cai 8,3% na bolsa; Ibovespa recua 1,1%",
-     "fonte": "Visno Invest",
-     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPMjBwSHN6cDhTM0NXZENPQlR1VmVwQVd3aEwzMXFuOVQ4bzc3T1UtaUhvME5iaHNPbUF1b1VMMkRqS1JOaDVoMDN0eGhqOWFJNFJweTNDZ2h1aGNOU0FaWTVXTm9ZUWZsZWtGVVgtUUxta0NEbDFwYUJDRTJYME5rbmdIOVhCYlZpQm55OU8yUXRKaFZ6U3lzT2dsNA?oc=5",
-     "data": "2026-12-22T19:45:46Z"
     }
    ]
   },
@@ -277,7 +277,7 @@
    "min_52s": 4.63,
    "max_52s": 17.43,
    "dist_min_52s": 17.3,
-   "rsi14": 42.4,
+   "rsi14": 42.3,
    "pl": 17.5,
    "regras": [
     {
@@ -293,6 +293,12 @@
    "desde": "2026-11-27",
    "noticias": [
     {
+     "titulo": "SIMH3 avança forte enquanto o consenso ainda está dividido",
+     "fonte": "Acionista.com.br",
+     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQOWx5QU83MDhIT3FwZmJBMVNXQzdhRVdnOHFodE5JUlAxbHBUa1ltMERhbFhqbEd0ekk4VXFvVzdpTjNjTkpHbnh5S3F6b3gtYWhNcUllRjJ2aGxQZ0YwQm1rRUZ3ZEhaY0FsbWVBejFqcWJSN2RtX29qRi15LVNmcU55c3Qtc2k1Z21yQQ?oc=5",
+     "data": "2026-12-23T08:00:00Z"
+    },
+    {
      "titulo": "Fernando Simões vê cenário de ajustes na economia, mas com oportunidades de negócios",
      "fonte": "Bloomberg Línea Brasil",
      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPOWhKa3BOUDdnNlUxLTUxejUzaWlCbmtuRG1CaFFkSWc5bVlFS1JpRUY2X1VtWVRmUHpsVUtXRVdTWUE1b3prOWowQjh5Q3lKdXllbEhCNzRHOTBiR3VuSWJjdjRzSXFIMlNiOGpRdlhjNXNwc2xoZGhiVHl4UXBVb1NkY0xIYlZTSll3SGVXUFlzREVDUklVdUlKZzNEUXFLekpvbnVEWldxdFhsb2ROMHk1NERyLUhRRGtfNmdNMzF3bnlQR2fSAdoBQVVfeXFMTXlZZ2dvVE5KeGpreHpwRjJVU21HVEx1NlpOSGhRNEk4LUJ5d0xPaEE4blpRS29xNmY3NlprdWt4NEVMZlE3OWNsSEdCODhDYlhmSVhSWW94RFNubERXQmw3UXM5SlVoT3NJR19KeWVUc05jX0d3OXU3N0JueVZUbXBKMzEzRnQtbGVhQjVqS0hMUUlIc0plR3NXSVBVdUt0SGNaVUMxd1ZzVnVQdVdNY0tXc0c5dlplc2MwTGZ5ZkFrdHEzT0FhZWhrZW9KejNWUEZKeWN5QjNwaGc?oc=5",
@@ -303,12 +309,6 @@
      "fonte": "Visno Invest",
      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQeDFpWjdzSmtjMEdRRldyenZLUldHRVY4SmNrRWE5NEZ2Q2xlTXNQNDQ0LWI2djQtajRRT05ybEN3anJWMElyd3JGamF5NUZndXNJU1FmTG1iRkpMVjF0VmVtLWtSemF4a2w4dHlqdVlNa1daTWc4YU0tUWYxckR6WWhXM3lia2htbW9MTTlkRElka085VWxvUk9ISmg?oc=5",
      "data": "2026-12-23T17:30:48Z"
-    },
-    {
-     "titulo": "AZEV3 avança 10,5% e PGMN3 cai 4,6% na B3; Ibovespa sobe 0,5% hoje",
-     "fonte": "Visno Invest",
-     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOaEVUbE9lR0xOYWg0V180NVlMdnIwb05MWjFwZ2Q5Mm9BaDB6RmJ6WUtpSDdGX0RBbHJZUHJ0SGkxYlR6V1g5WkNLamVjMFd1dDNNV1VxbVI4ZF8zT25DQ0E0WThDcWdiQ3hpTllNaDB6S29FdUF1aG1XUEg2R2d4OHd5ektmNk9HYmhfX3gzc2lyYVZaRWVranpTaktJQQ?oc=5",
-     "data": "2026-12-23T18:35:46Z"
     }
    ]
   },
@@ -323,7 +323,7 @@
    "min_52s": 9.37,
    "max_52s": 18.68,
    "dist_min_52s": 0.0,
-   "rsi14": 23.0,
+   "rsi14": 23.2,
    "pl": 9.2,
    "regras": [
     {
@@ -344,7 +344,7 @@
     },
     {
      "id": "rsi_baixo",
-     "texto": "RSI 14 em 23,0"
+     "texto": "RSI 14 em 23,2"
     },
     {
      "id": "abaixo_da_media",
@@ -385,7 +385,7 @@
    "min_52s": 3.85,
    "max_52s": 10.53,
    "dist_min_52s": 17.9,
-   "rsi14": 39.7,
+   "rsi14": 39.8,
    "pl": null,
    "regras": [
     {
@@ -435,7 +435,7 @@
    "min_52s": 26.21,
    "max_52s": 54.87,
    "dist_min_52s": 7.7,
-   "rsi14": 42.9,
+   "rsi14": 42.7,
    "pl": 7.2,
    "regras": [
     {
@@ -477,7 +477,7 @@
    "min_52s": 2.19,
    "max_52s": 6.97,
    "dist_min_52s": 29.7,
-   "rsi14": 48.7,
+   "rsi14": 48.5,
    "pl": 7.9,
    "regras": [
     {
@@ -519,7 +519,7 @@
    "min_52s": 2.2,
    "max_52s": 7.54,
    "dist_min_52s": 5.7,
-   "rsi14": 41.7,
+   "rsi14": 42.0,
    "pl": 4.7,
    "regras": [
     {
@@ -561,7 +561,7 @@
    "min_52s": 0.83,
    "max_52s": 3.25,
    "dist_min_52s": 25.3,
-   "rsi14": 44.0,
+   "rsi14": 44.1,
    "pl": null,
    "regras": [
     {
@@ -643,7 +643,7 @@
    "min_52s": 6.31,
    "max_52s": 14.57,
    "dist_min_52s": 8.4,
-   "rsi14": 44.0,
+   "rsi14": 43.9,
    "pl": 3.2,
    "regras": [
     {
@@ -685,7 +685,7 @@
    "min_52s": 1.59,
    "max_52s": 13.78,
    "dist_min_52s": 14.5,
-   "rsi14": 37.9,
+   "rsi14": 36.9,
    "pl": null,
    "regras": [
     {
@@ -731,7 +731,7 @@
    "min_52s": 8.35,
    "max_52s": 16.25,
    "dist_min_52s": 1.2,
-   "rsi14": 39.3,
+   "rsi14": 39.4,
    "pl": 5.7,
    "regras": [
     {
@@ -812,7 +812,7 @@
    "min_52s": 1.37,
    "max_52s": 4.75,
    "dist_min_52s": 22.6,
-   "rsi14": 42.7,
+   "rsi14": 42.6,
    "pl": 7.0,
    "regras": [
     {
@@ -835,7 +835,7 @@
    "min_52s": 7.04,
    "max_52s": 9.98,
    "dist_min_52s": 11.8,
-   "rsi14": 46.3,
+   "rsi14": 46.2,
    "pl": null,
    "regras": [
     {
@@ -885,7 +885,7 @@
    "min_52s": 13.48,
    "max_52s": 21.25,
    "dist_min_52s": 3.1,
-   "rsi14": 31.1,
+   "rsi14": 31.2,
    "pl": null,
    "regras": [
     {
@@ -916,7 +916,7 @@
    "min_52s": 2.98,
    "max_52s": 5.83,
    "dist_min_52s": 4.0,
-   "rsi14": 42.6,
+   "rsi14": 42.8,
    "pl": 13.9,
    "regras": [
     {
@@ -997,7 +997,7 @@
    "min_52s": 46.43,
    "max_52s": 97.97,
    "dist_min_52s": 2.3,
-   "rsi14": 29.7,
+   "rsi14": 29.8,
    "pl": null,
    "regras": [
     {
@@ -1010,7 +1010,7 @@
     },
     {
      "id": "rsi_baixo",
-     "texto": "RSI 14 em 29,7"
+     "texto": "RSI 14 em 29,8"
     },
     {
      "id": "abaixo_da_media",
@@ -1032,7 +1032,7 @@
    "min_52s": 4.03,
    "max_52s": 8.47,
    "dist_min_52s": 3.0,
-   "rsi14": 31.5,
+   "rsi14": 31.6,
    "pl": null,
    "regras": [
     {
@@ -1109,7 +1109,7 @@
    "min_52s": 54.19,
    "max_52s": 91.62,
    "dist_min_52s": 1.9,
-   "rsi14": 38.0,
+   "rsi14": 37.9,
    "pl": 108.4,
    "regras": [
     {
