@@ -1,6 +1,6 @@
 {
  "versao": 1,
- "gerado_em": "2026-12-29T00:53:58Z",
+ "gerado_em": "2026-12-29T02:35:03Z",
  "pregao": "2026-12-28",
  "resumo": {
   "monitorados": 105,
@@ -93,10 +93,10 @@
      "data": "2026-12-23T08:00:00Z"
     },
     {
-     "titulo": "Movida (MOVI3) aprova R$ 300 milhões em JCP com data de corte em 23 de dezembro",
-     "fonte": "Jornal Opinião",
-     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQcGpHS1JLQ0ZEZzBnLUdkLU50bUwxQjhXcnRFRm9JNUFUTlJfY010SWFxNGVaeUtmTnJIeWE3TVNBZ2NuTW9kdThid08wN0dlMm1hNUJiWDkxb0hMYXAybF8wUXpsU1Q2TWJSYVU1N2xZTGljS0RlMDRKVE5ySERkYnhRVmZvQjJJRlFtWHdrWktpX2RGdGlLSVlELWdfVm1uWUdhSmln?oc=5",
-     "data": "2026-12-22T02:02:04Z"
+     "titulo": "MOVI3: preço-alvo dispara, mas a tese depende da queda da Selic",
+     "fonte": "Acionista.com.br",
+     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOTkt2Q1NKUnZBY3Q1UW1tMU5mVG5HQWRLVDNmclFEYjR3Z1BIdVlFRXdDYWNXR1hSOWRCWEtxQ005eGZqYWVRc3ZjTGp0cTMycDExQkdELTZmby15MDlpWkh0NDFVdnRKcjVtTHZ3QkRIdF9uaUxtQ1hOM0VrSk5JeUZUTmRjYVhhSnc0X01sYzk?oc=5",
+     "data": "2026-12-23T08:00:00Z"
     }
    ]
   },
@@ -145,16 +145,16 @@
      "data": "2026-12-26T08:00:00Z"
     },
     {
+     "titulo": "ONCO3 avança 7,0% e PDGR3 recua 8,3% na bolsa; Ibovespa cai 0,1%",
+     "fonte": "Visno Invest",
+     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPZFY0NFFqbHQxUVp5UFFabWh2YUFoSlBHcm5Cb0IwT2dPVW43bDdCLVpwQ0hxSjFXbDR5WWVWaGszM1AwT1FPT0FmWF8xODVFZ0tiQnlkNjZnNWdGTGI1bEVpV0lnTzZaOVNOR3UxVzRPU1duV2FoOTZydzg2dWhCanBjYlZJLWo2ZXZkTGZkalV4TWUxT2dBMHRlWQ?oc=5",
+     "data": "2026-12-28T19:40:44Z"
+    },
+    {
      "titulo": "Dividendos e JCP: Ambev (ABEV3), Cemig (CMIG4) e outras empresas pagam na última semana de 2026",
      "fonte": "Suno - Investimentos Inteligentes",
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9DN0xUUXR1RHRLQy1rcTJTOFdrcEtlWHlBcEtYQXYzaUVNSjBzN08xYUtUZ2dVak1yY3J5cWhlbW9JU2J2eUFmNHJYd0p1OTRiTklLWmxjSUI4ajJPSURjSTVxSEM5MnBtcHRzWHZ3RU50eU5OcGlVQmp1Q1FyWlU?oc=5",
      "data": "2026-12-28T12:55:33Z"
-    },
-    {
-     "titulo": "CSNA3 sobe 5,4% e PMAM3 cai 8,3% na bolsa hoje; Ibovespa recua 0,3%",
-     "fonte": "Visno Invest",
-     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOLVZSUkRTaTM3RnJ6a0Q5dkY1OWIxem90UEFURGJOM0lVdEFQaW9VV054UHRibGdCVjRldFBMQmFuRFVlR0RIWW9CM05TRW1weFlKRjhzSTdqYndiTWdhdU9CNVhRSFkyMUpfR0NuR3N5bE1jWl8teWNaRXF4YWNqUl9fcjh3SXAxMHBrXzJPNUN0Y01UczZFQXFqYk90NWM?oc=5",
-     "data": "2026-12-28T17:30:55Z"
     }
    ]
   },
@@ -249,7 +249,7 @@
     {
      "titulo": "Hapvida (HAPV3)",
      "fonte": "trademap.com.br",
-     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9ocmM4QlpIY1JOUVFMR041TFZFUm52Y1ZnVUdSYjM4RWE5cFR1VU9DT25qVXYxRGowVXJHU1k4cTFCdl83SGVwXzBVbkRpay1uRXcyV1VGVTFZaEpNSUZTUlJhX3FvVXU3Mnc?oc=5",
+     "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPa1RHNnV0bXg2U0tzOW1zY2lPbmNaUUR5bkM3QWRWMlp5c0N3WGZJNG1ROTFZQ1ZwWmtsYkhYVnh6aHo1TUNweFdCOExtMl8zVFdzMTRqbjJMRXozUzhOYnFnenlUNWlVcG5YRVpHYXR5ZmlkRERIUEVxUHZQTVN3WUVR?oc=5",
      "data": "2026-12-23T22:37:32Z"
     },
     {
