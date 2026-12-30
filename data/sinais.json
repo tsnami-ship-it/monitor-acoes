@@ -1,6 +1,6 @@
 {
  "versao": 1,
- "gerado_em": "2026-12-29T22:39:19Z",
+ "gerado_em": "2026-12-30T00:57:04Z",
  "pregao": "2026-12-29",
  "resumo": {
   "monitorados": 105,
@@ -19,7 +19,7 @@
    "min_52s": 1.23,
    "max_52s": 18.88,
    "dist_min_52s": 717.1,
-   "rsi14": 45.5,
+   "rsi14": 45.6,
    "pl": null,
    "regras": [
     {
@@ -69,7 +69,7 @@
    "min_52s": 3.76,
    "max_52s": 13.93,
    "dist_min_52s": 114.9,
-   "rsi14": 44.9,
+   "rsi14": 45.0,
    "pl": null,
    "regras": [
     {
@@ -92,13 +92,13 @@
      "titulo": "MGLU3 - Magazine Luiza - Resultados, Dividendos, Cotação e Indicadores",
      "fonte": "Investidor10",
      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1vU0c1WXNBOXptRGtJTHhLdkpHZUFsNERneUUtbG4td3lCbUtMWTh5LTRGclZUbHJ1cjdIYm1WLUthSHc5aElzdkluWlJKVHVYZnc?oc=5",
-     "data": "2026-12-29T21:07:09Z"
+     "data": "2026-12-30T00:09:37Z"
     },
     {
-     "titulo": "Magalu (MGLU3) cai 7% após negar tratativas com JD; entenda o caso",
+     "titulo": "Magalu (MGLU3) cai mais de 19% após negar tratativas com JD; entenda o caso",
      "fonte": "InfoMoney",
      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQQlZBbmx5MDFrTlJVZi1iUHJ1XzhVY1dfSXVEUjBtYlB1ZGlUZ0VCU21rNjJyYVZMa1hENHBrYjBQRHJTSkQ4NGdtNjlCUC1uOUk5YVJ6aWpxMzFSUWRaU2IxdUpsZ3dnR1liSXJSWGxGbUt0Zm90MWdnUElGT1V2UEhqejJQNFlOU09YUNIBkgFBVV95cUxQZFd1VW9WRXlGY0hmaDhoOEVkTmNTSW11RGpScGU3cUJ3ZlRLOUVKMkRDcW5yYmdvdjB6WnhBelpyYUV3WVMweloyc2pVQjZKYkdVMWJMWnhibXd1Mm83S1Z2cG1xYjdjUGJFSlhZTmJ5X2JPa3lKRDlLWU83MDFSWWVWSkxDWllMVGxpTDVRRXRUUQ?oc=5",
-     "data": "2026-12-29T13:59:45Z"
+     "data": "2026-12-29T22:17:24Z"
     },
     {
      "titulo": "De queda a salto de 12%: Magazine Luiza (MGLU3) vive montanha-russa na bolsa após entrar na mira de gigante chinesa",
@@ -119,7 +119,7 @@
    "min_52s": 1.59,
    "max_52s": 13.78,
    "dist_min_52s": 3.1,
-   "rsi14": 31.4,
+   "rsi14": 31.6,
    "pl": null,
    "regras": [
     {
@@ -173,7 +173,7 @@
    "min_52s": 7.79,
    "max_52s": 16.94,
    "dist_min_52s": 13.2,
-   "rsi14": 52.0,
+   "rsi14": 52.1,
    "pl": 5.6,
    "regras": [
     {
@@ -273,16 +273,16 @@
    "desde": "2026-12-29",
    "noticias": [
     {
-     "titulo": "Bradesco (BBDC4) ou Itaú (ITUB4): qual pagou mais dividendos em 12 meses?",
-     "fonte": "ativovirtual.com.br",
-     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPMW9TTUZ0YlFEYTc4aGpVY3hqU0RabU1JVEJNXy1HbVEwSl9IVEw0SW01MjRXWHJLeElHdHF1UmVZU2RSMVlFaGNEU2VKdmxTQTFhcHI0WHBuMUY2bGRMOVB4YnR2OXVwcDFHRmE3N19QYkdkb3VSQnhQS051dmhWU3ZBYk9oMWdwSHhWSXU2NzFEbHFDVFVKZkFlcw?oc=5",
-     "data": "2026-12-27T15:00:00Z"
-    },
-    {
      "titulo": "Cotação Bradesco (BBDC4) hoje: veja preços, gráficos e notícias em Tempo Real",
      "fonte": "Money Times",
      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBqNUNIMDlQV2REdllhakN2eHJNSTVqNC1iTzAxa3pyT2ZxUUR6V0VLdGEtU0I2cmgwTm9JRmRtZEtKelA1Q29lR1Zjd01sOEZjLTNRN3NRVQ?oc=5",
      "data": "2026-12-23T08:00:00Z"
+    },
+    {
+     "titulo": "Bradesco (BBDC4) ou Itaú (ITUB4): qual pagou mais dividendos em 12 meses?",
+     "fonte": "ativovirtual.com.br",
+     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPMW9TTUZ0YlFEYTc4aGpVY3hqU0RabU1JVEJNXy1HbVEwSl9IVEw0SW01MjRXWHJLeElHdHF1UmVZU2RSMVlFaGNEU2VKdmxTQTFhcHI0WHBuMUY2bGRMOVB4YnR2OXVwcDFHRmE3N19QYkdkb3VSQnhQS051dmhWU3ZBYk9oMWdwSHhWSXU2NzFEbHFDVFVKZkFlcw?oc=5",
+     "data": "2026-12-29T10:21:06Z"
     },
     {
      "titulo": "PETR4, VALE3 e BBDC4: resultados anuais de 2026 na semana que vem",
@@ -315,12 +315,6 @@
    "desde": "2026-12-29",
    "noticias": [
     {
-     "titulo": "Bradesco (BBDC3): recuperação dos lucros pode surpreender o mercado?",
-     "fonte": "Acionista.com.br",
-     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNTWZrbTBOY2VRLXJWMmJZVTNBMzdGeHpuTlhFR3llX0RqX1lkaEw4dFQ2aTk5RjFVX050Z055eUVaSThIMHFhWHIwZGRETkFWYmlFTjBUTmtvT0JMSXg2M2U2Z0c1aG1uTEhremRHRjhxSV9tUGIxdThVaHlsajU3YnVfVzdQaWtBZk5oNUZONWFuYkJm?oc=5",
-     "data": "2026-12-23T08:00:00Z"
-    },
-    {
      "titulo": "Empresas do Ibovespa pagaram R$ 130 bilhões em dividendos em 2026; veja ranking",
      "fonte": "Money Times",
      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOb2VFSjhCQ2hacHpWVHpwMFBzTXI0Y01vd1ZZazEyTWJKbzl0Y05xLUNaVGtPLVFFUlJfa2Q3WnRaMENLRHlhNWdtOWpkcVA0QmJxVkxOQkxFQk9TUi0wSllCci14aG1lMGRTNnN5R3AydV8wMXlDTndSQVk5UVRBUlU5R1RwOVRKOEJjOXZvdXk1NmpOZTRNbUlfNUhEZktQU01wSFA4Qmp4dFdE?oc=5",
@@ -331,6 +325,12 @@
      "fonte": "ativovirtual.com.br",
      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNTDA1SUdJeG9idlIxSVM3YTlfRjZkNEhWQWktUE9xQm96ajdOSEc2V3E4am80cjZTRjk5YVVOZDNvY2V2Q0F1eFM0NzItaWxaOC1MbkNJZlcxZ05uNEZhZVktMnVNMm5WR25yR2RBbFgzUDhYak1qLUhkdkRXN3gtYjlQRG92aE5MQzlaOW5odjhBeVE0ZEE?oc=5",
      "data": "2026-12-23T14:46:17Z"
+    },
+    {
+     "titulo": "Bradesco (BBDC4) ainda tem potencial?",
+     "fonte": "Acionista.com.br",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5fNExuaFlJT0FEeHk3R1ZIbVlXRlpjYUpkWFpJQnFMWU5nb1poSWhua2hlZS1kS2lTMy05ZGZpZUJTcy03ckNacGp3QUdnOWhldzdZQVpRb3VFVUd0a3dxQWFUeTJ4bnN3b3BGbg?oc=5",
+     "data": "2026-12-29T19:56:04Z"
     }
    ]
   },
@@ -345,7 +345,7 @@
    "min_52s": 3.71,
    "max_52s": 11.15,
    "dist_min_52s": 3.2,
-   "rsi14": 35.4,
+   "rsi14": 35.5,
    "pl": null,
    "regras": [
     {
@@ -399,7 +399,7 @@
    "min_52s": 6.12,
    "max_52s": 8.94,
    "dist_min_52s": 10.8,
-   "rsi14": 51.5,
+   "rsi14": 51.7,
    "pl": null,
    "regras": [
     {
@@ -441,7 +441,7 @@
    "min_52s": 54.19,
    "max_52s": 91.62,
    "dist_min_52s": 1.2,
-   "rsi14": 36.5,
+   "rsi14": 36.3,
    "pl": 107.6,
    "regras": [
     {
@@ -563,12 +563,6 @@
      "data": "2026-12-23T21:03:02Z"
     },
     {
-     "titulo": "RECV3, ITUB4, SLCE3, BRAP4 e mais: as novidades que você precisa saber",
-     "fonte": "Acionista.com.br",
-     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNRmllemtRZDNVdHl5UUgwekdsOTlRX2xZcnRPX19TOWZ5bE1USC1La3dwcUozSmU5cVJZX1hXcGFia3VTbG5zS2trMmozYlZrRkNSb1prcThsMnhUTm5iSWxubXlGdTZnU0V1Zk1xcjZ1M1phM3RoZHNJZmh4TDNRQlJnRUtXOXFPb08tdzFYZkdlUmVCNnBr?oc=5",
-     "data": "2026-12-29T10:01:31Z"
-    },
-    {
      "titulo": "BBAS3: CSLL maior pode salvar dividendo? O que a nova lei muda na tese",
      "fonte": "ativovirtual.com.br",
      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxORU4xQUFJMFhlNGdkc085cjgtSHRUdGZyS1dYblNTZHdHa3haRzhTS3VwT2d4Q1BNQzh1d09qU056cmFYOF9GNG85MXhuVHFhMjlLeFlUblc1T1ZPaEVoVjZCNzQ1X01XQ3ZiRW50SFRnaXBJQmFGMEIyNHBpNV9IZ1BrVVhISW11bXVidzRwNlZ0QXpqQXlfRVhaSXNpS21zdm5rLVltQ1MxZ0Y1UURnTS1VZW9CQQ?oc=5",
@@ -617,7 +611,7 @@
    "min_52s": 2.98,
    "max_52s": 5.83,
    "dist_min_52s": 4.0,
-   "rsi14": 42.8,
+   "rsi14": 43.1,
    "pl": 13.9,
    "regras": [
     {
@@ -657,7 +651,7 @@
    "min_52s": 5.34,
    "max_52s": 20.48,
    "dist_min_52s": 3.0,
-   "rsi14": 46.4,
+   "rsi14": 46.7,
    "pl": 4,
    "regras": [
     {
@@ -679,16 +673,16 @@
      "data": "2026-12-23T08:00:00Z"
     },
     {
+     "titulo": "MOVI3: preço-alvo dispara, mas a tese depende da queda da Selic",
+     "fonte": "Acionista.com.br",
+     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOTkt2Q1NKUnZBY3Q1UW1tMU5mVG5HQWRLVDNmclFEYjR3Z1BIdVlFRXdDYWNXR1hSOWRCWEtxQ005eGZqYWVRc3ZjTGp0cTMycDExQkdELTZmby15MDlpWkh0NDFVdnRKcjVtTHZ3QkRIdF9uaUxtQ1hOM0VrSk5JeUZUTmRjYVhhSnc0X01sYzk?oc=5",
+     "data": "2026-12-23T08:00:00Z"
+    },
+    {
      "titulo": "PDGR3 sobe 8,3% e PMAM3 cai 8,3% na B3 hoje; Ibovespa perde 0,3%",
      "fonte": "Visno Invest",
      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOcDRtVUxoNlVRUWtOQzFaak8wRy16eFFwLS1hLW51aEpBaGJOdUxlcVFrUkZ2NHliM0lndWNlbS05b2tQTm8ybU8yT0RYbnVBVGh2OFlZQ2FRaE9qYnFheHVMU3FYcG94R202bjJhQU1BUzNBOTVqamJDM0ZHbWZDY3RmQi12bUJGWm1TQzVhczdzY2pLcFF3R3ljQQ?oc=5",
      "data": "2026-12-28T18:35:46Z"
-    },
-    {
-     "titulo": "Maiores altas da semana: AZEV3 sobe 59,2%; VAMO3 e WDCN3 também avançam",
-     "fonte": "Visno Invest",
-     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPU1lpZkllNVNTQngzalhIYlhOX3h5WVJnaF9Nd3JxQzZtaEphQzh3RHNNaEdWSW56ZFdCaTkyZWJqRXJfeVdWNENkVnhBUV9PQ204TzFKY2hGaUlRWEp6ZG45MjJ6VGx1TTdCdGNScGxrMXgyMXVZa1N0RUk1YmUzSXNHdDROWnh2eTRMSFJkcnNjTk1GOVJsa2dTWDJDMG5USWIyMlJ3LWc?oc=5",
-     "data": "2026-12-26T14:00:15Z"
     }
    ]
   },
@@ -703,7 +697,7 @@
    "min_52s": 26.21,
    "max_52s": 54.87,
    "dist_min_52s": 7.9,
-   "rsi14": 45.7,
+   "rsi14": 46.0,
    "pl": 7.2,
    "regras": [
     {
@@ -726,7 +720,7 @@
    "min_52s": 2.98,
    "max_52s": 7.14,
    "dist_min_52s": 3.4,
-   "rsi14": 42.3,
+   "rsi14": 42.4,
    "pl": 3.9,
    "regras": [
     {
@@ -753,7 +747,7 @@
    "min_52s": 3.35,
    "max_52s": 8.33,
    "dist_min_52s": 11.0,
-   "rsi14": 42.7,
+   "rsi14": 43.0,
    "pl": null,
    "regras": [
     {
@@ -776,7 +770,7 @@
    "min_52s": 3.66,
    "max_52s": 7.29,
    "dist_min_52s": 8.2,
-   "rsi14": 49.6,
+   "rsi14": 49.8,
    "pl": null,
    "regras": [
     {
@@ -799,7 +793,7 @@
    "min_52s": 4.03,
    "max_52s": 8.47,
    "dist_min_52s": 4.2,
-   "rsi14": 34.0,
+   "rsi14": 34.1,
    "pl": null,
    "regras": [
     {
@@ -830,7 +824,7 @@
    "min_52s": 6.31,
    "max_52s": 14.57,
    "dist_min_52s": 10.0,
-   "rsi14": 45.6,
+   "rsi14": 45.8,
    "pl": 3.2,
    "regras": [
     {
@@ -853,7 +847,7 @@
    "min_52s": 8.35,
    "max_52s": 16.25,
    "dist_min_52s": 2.8,
-   "rsi14": 42.4,
+   "rsi14": 42.7,
    "pl": 5.8,
    "regras": [
     {
@@ -880,7 +874,7 @@
    "min_52s": 13.68,
    "max_52s": 33.52,
    "dist_min_52s": 3.1,
-   "rsi14": 36.5,
+   "rsi14": 36.6,
    "pl": 6.4,
    "regras": [
     {
@@ -934,7 +928,7 @@
    "min_52s": 13.48,
    "max_52s": 21.25,
    "dist_min_52s": 5.0,
-   "rsi14": 36.3,
+   "rsi14": 36.4,
    "pl": null,
    "regras": [
     {
@@ -965,7 +959,7 @@
    "min_52s": 2.46,
    "max_52s": 11.32,
    "dist_min_52s": 30.1,
-   "rsi14": 47.2,
+   "rsi14": 47.0,
    "pl": null,
    "regras": [
     {
@@ -988,7 +982,7 @@
    "min_52s": 3.85,
    "max_52s": 10.53,
    "dist_min_52s": 20.3,
-   "rsi14": 42.0,
+   "rsi14": 42.2,
    "pl": null,
    "regras": [
     {
@@ -1011,7 +1005,7 @@
    "min_52s": 2.2,
    "max_52s": 7.54,
    "dist_min_52s": 7.9,
-   "rsi14": 44.4,
+   "rsi14": 44.6,
    "pl": 4.8,
    "regras": [
     {
@@ -1034,7 +1028,7 @@
    "min_52s": 13.29,
    "max_52s": 28.86,
    "dist_min_52s": 6.1,
-   "rsi14": 45.5,
+   "rsi14": 45.3,
    "pl": 8.6,
    "regras": [
     {
@@ -1061,7 +1055,7 @@
    "min_52s": 10.1,
    "max_52s": 22.28,
    "dist_min_52s": 10.9,
-   "rsi14": 40.0,
+   "rsi14": 40.1,
    "pl": null,
    "regras": [
     {
