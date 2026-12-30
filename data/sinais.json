@@ -1,7 +1,7 @@
 {
  "versao": 1,
- "gerado_em": "2026-12-30T02:53:29Z",
- "pregao": "2026-12-29",
+ "gerado_em": "2026-12-30T20:51:24Z",
+ "pregao": "2026-12-30",
  "resumo": {
   "monitorados": 105,
   "com_sinal": 30,
@@ -9,30 +9,693 @@
  },
  "sinais": [
   {
-   "ticker": "AZEV3",
-   "nome": "AZEVEDO E TRAVASSOS S.A.",
-   "tipo": "acao",
-   "preco": 10.05,
-   "var_dia": -27.17,
-   "var_semana": -7.12,
-   "var_mes": -33.0,
-   "min_52s": 1.23,
-   "max_52s": 18.88,
-   "dist_min_52s": 717.1,
-   "rsi14": 45.6,
+   "ticker": "TRXF11",
+   "nome": "FII TRX REAL",
+   "tipo": "fii",
+   "preco": 44.55,
+   "var_dia": -5.57,
+   "var_semana": -6.41,
+   "var_mes": -20.64,
+   "min_52s": 41.75,
+   "max_52s": 97.4,
+   "dist_min_52s": 6.7,
+   "rsi14": 22.8,
    "pl": null,
    "regras": [
     {
      "id": "queda_dia",
-     "texto": "Caiu 27,2% no dia"
+     "texto": "Caiu 5,6% no dia"
+    },
+    {
+     "id": "queda_semana",
+     "texto": "Caiu 6,4% em 5 pregões"
     },
     {
      "id": "queda_mes",
-     "texto": "Caiu 33,0% em 21 pregões"
+     "texto": "Caiu 20,6% em 21 pregões"
+    },
+    {
+     "id": "rsi_baixo",
+     "texto": "RSI 14 em 22,8"
     },
     {
      "id": "abaixo_da_media",
-     "texto": "11,8% abaixo da média de 50 pregões"
+     "texto": "20,7% abaixo da média de 50 pregões"
+    }
+   ],
+   "pontos": 5,
+   "desde": "2026-11-26",
+   "noticias": [
+    {
+     "titulo": "FII TRXF11 corta dividendos em 35% e promete mudanças para os cotistas",
+     "fonte": "InfoMoney",
+     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxORjBhVmdRMjQ0U2JvM1FlZVNTUDFkVTBDTVVIQ2dtWE9mcVBYN01lY1JWRnYxaEEzN0l5dlJKa21KVmd4UTVOX05HQlUyWjRYV1lscnF0dEk4VVhUZGdYSkxERnZLY29qVUlndElLWFpZT0pHR25Sai1jYmNSYUowSGhIcEl4OXfSAYwBQVVfeXFMT1FWV19qSHZxVEZZTUZBel9OVnpPVkVmV3ROSTNQZm9xQzhwb3FRVS00TGNNR29GOEdXV0pzRUpDT0xzTWhaODA0SDRlanlIYkFTX2xUd0RGQl9BUXAtTmxjd3J1WHpQdThBYjBlZUwtMUcxV2VQM0o4YlhuTGtZZDZ0QlBiVmIwNkl0Z3c?oc=5",
+     "data": "2026-12-30T13:58:12Z"
+    },
+    {
+     "titulo": "Sem confiança, cotistas do TRXF11 se mobilizam para pedir substituição da gestora após queda de 51% na Bolsa",
+     "fonte": "SiiLA Brasil",
+     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNMmUtbnZPUEFDMEFUVFVFTnQ3N1RMWkRncklvV2VNSHgtRHl5X3c5bjZJRXZxYkJ3Y3YwbENFdjY0V2JPdVlFTzkwR2FwUXUwRGRVdHltektHaEc1SDFtc0w1NUtTWlZkVVgwMmdjZXBBTGVKVjJYdzYzclBBUGpkRnNTc0FSZkRCVG1wSWwwT1ZXZ01BdzE4?oc=5",
+     "data": "2026-12-28T10:00:00Z"
+    },
+    {
+     "titulo": "TRXF11: como foi o desempenho em 2026 e o que esperar para 2027",
+     "fonte": "Fiis",
+     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFB2eVZrcUVLRFhGTGVaempkcGxjbXptOWU0dnlvalZEeWJidkRIeXRucldyWjN5bEdiQkMzYUhHNWNHRGZUcDV2dDdfZkxYUWt6aDg4MDBsU3ZueldBNDB4MFpJRFpRVkt6WmttVm1GTFRPUGR4cG1kTDlveHY?oc=5",
+     "data": "2026-12-25T12:00:12Z"
+    }
+   ]
+  },
+  {
+   "ticker": "BRAV3",
+   "nome": "BRAVA ENERGIA S.A.",
+   "tipo": "acao",
+   "preco": 10.64,
+   "var_dia": -5,
+   "var_semana": -3.1,
+   "var_mes": -20.95,
+   "min_52s": 10.1,
+   "max_52s": 22.28,
+   "dist_min_52s": 5.3,
+   "rsi14": 35.3,
+   "pl": null,
+   "regras": [
+    {
+     "id": "queda_dia",
+     "texto": "Caiu 5,0% no dia"
+    },
+    {
+     "id": "queda_mes",
+     "texto": "Caiu 21,0% em 21 pregões"
+    },
+    {
+     "id": "abaixo_da_media",
+     "texto": "25,3% abaixo da média de 50 pregões"
+    }
+   ],
+   "pontos": 3,
+   "desde": "2026-12-29",
+   "noticias": [
+    {
+     "titulo": "Brava Energia (BRAV3) ou PRIO (PRIO3): qual pagou mais dividendos em 12 meses?",
+     "fonte": "ativovirtual.com.br",
+     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPNmtvRV96MVhmdHluRFROQnU3VlJxU01laEE1ZkFsaFdTS0llcjI1TDJUcGVHWEFsUFMtd2xvMWFzbHpLNHlRbUU3OXFmNk03WE82aXFIaDdIMG9CSzFpTXBRUDJhd3o2Nkt2d1QzZFA2WUdVdlB4YXYyaWdHQ21jTlZtMlhOaFdHYlVrTWl6cU1BcDgwN19UV0ZyR3hBMEE4NFE?oc=5",
+     "data": "2026-12-29T10:01:06Z"
+    },
+    {
+     "titulo": "PRIO e Brava caem com baixa do petróleo, mas longe das mínimas; Petrobras sobe",
+     "fonte": "InfoMoney",
+     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPNXlURDBDclFaVVVMQlduRzY0QkRINFRER29qd2p2MFFJNmpiVWZWTk53WlpwNlhxLUxlRldDYzJ3c3dVSG9KRE5YQWdPaFcydzlOdGtxSnlUOFF3WVN4NjZKUE9HUHRxZWtRb2V4TDdtajg0YlJpbjVPYnhhRWpNc1E2TXFVSHF0MURzQkJOcEJnbUpwZXdQMmtTNHBYdHhwN3FSR25Udm11QzBi0gGyAUFVX3lxTFA2N29xWDN5ZFdzM0JMR2dOVUhkaG13UFpBQnNIZy00UWVDZWNJeFlLeGxuUTRqeHNUbHU4U2pxZV9PdC1saUVBdHNab3R1TDIyUzZwbFowUnpUN1RleHBnNU9LQkZPYVhMSEpXRUVpSmNKTmxsZVJrLVVSaTFPQkJtcDQ2ZFZwU2M2UmF4b2ZyeE5KVnBZd2NRcmczamhSa21hMHNXbFNWd05qRlh4bjg5MkE?oc=5",
+     "data": "2026-12-23T21:32:55Z"
+    },
+    {
+     "titulo": "BHIA3 sobe 7,4% e GFSA3 cai 9,5% na B3 hoje; Ibovespa recua 0,04%",
+     "fonte": "Visno Invest",
+     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPcTVYbjdOeC1OQkV5QkF1cW40TldTSDkxbVdGMmZpZUs0NlRqZzE2cjdlSTRXSjRfeGpESmwzR1NnYnRydWZNVHgtODQzLS1QNXE5U1p3U0hST2pGaGNpM0MwdUNteGxzbHFwR29YcEVIUkU5bzJ0MFg5UmcxTUswUVRaUFRTMzl6b1dENmJ2dVloXzdaMkpEbGx0Wlg?oc=5",
+     "data": "2026-12-30T18:40:51Z"
+    }
+   ]
+  },
+  {
+   "ticker": "LIGT3",
+   "nome": "LIGHT S.A.",
+   "tipo": "acao",
+   "preco": 2.25,
+   "var_dia": -3.85,
+   "var_semana": -13.46,
+   "var_mes": -16.67,
+   "min_52s": 2.21,
+   "max_52s": 5.9,
+   "dist_min_52s": 1.8,
+   "rsi14": 35.7,
+   "pl": 0.4,
+   "regras": [
+    {
+     "id": "queda_semana",
+     "texto": "Caiu 13,5% em 5 pregões"
+    },
+    {
+     "id": "queda_mes",
+     "texto": "Caiu 16,7% em 21 pregões"
+    },
+    {
+     "id": "perto_minima_52s",
+     "texto": "A 1,8% da mínima de 52 semanas (R$ 2,21)"
+    },
+    {
+     "id": "abaixo_da_media",
+     "texto": "18,0% abaixo da média de 50 pregões"
+    }
+   ],
+   "pontos": 4,
+   "desde": "2026-12-29",
+   "noticias": [
+    {
+     "titulo": "Top 5 Recomendações da Semana: oportunidades em ações",
+     "fonte": "Safra",
+     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9FZzJTVERzM1RlV1JVMEsydTN0a3BWWGJvTWxTQk5WcF9mYTcwZ0g1QkpiSTU2M0tvNWdNWDQ3QjdYeG84Vk9RRm9RejFKTlNEdHJhaFRqVV9ob1ZQQ201a2hIWk01ZU1NVXdjNkQybTZVQk0?oc=5",
+     "data": "2026-12-28T16:48:20Z"
+    },
+    {
+     "titulo": "Maiores baixas da semana: ASAI3 cai 10,3%, HAPV3 recua 8,4% e ALPA4, 8,3%",
+     "fonte": "Visno Invest",
+     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNcVZRLVA0QWQ3S2Q2V1c0V1dlTEd3Umhvb3NXcUpJOHMyZ1pVNHVFbUtZbU9RQ3pjNzJoYWZMdUFTSmdkVTU0VnVjdm03QU1hQkdaSXVfcTBVRW5ma2kwSnl0b1ItaW43Q3hCcGs1eGRQOGhuRDNHeVkweWZVdGVYUXZVbXEyYVAzWW1zeHhqZi03TnVWSUgzM2ZUT2daVUNwekladg?oc=5",
+     "data": "2026-12-26T18:00:12Z"
+    },
+    {
+     "titulo": "AZEV3 sobe 9,9% e Ibovespa avança 0,3% na B3 nesta sessão",
+     "fonte": "Visno Invest",
+     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxObGh4NkszZGoyQzE1SnluUEJ2cG95aFp0TlVvaUVyVTFCaFREcVVLaVMxSk8wVUpNcUJlTzBHMkFBdUZZdUFLUVRrTHROU2Jta1pHN01Ndkx1cHhveGxNTmFDR2lzY0d2QWRja0pXclZBakNBUXFVQ2RvZWtmSHdzU012SVhaZUMxUXJCSFhUdi1seFVtTGc?oc=5",
+     "data": "2026-12-30T14:20:45Z"
+    }
+   ]
+  },
+  {
+   "ticker": "HAPV3",
+   "nome": "HAPVIDA PARTICIPACOES E INVESTIMENTOS SA",
+   "tipo": "acao",
+   "preco": 5.07,
+   "var_dia": -3.43,
+   "var_semana": -13.78,
+   "var_mes": -29.09,
+   "min_52s": 3.95,
+   "max_52s": 16.68,
+   "dist_min_52s": 28.4,
+   "rsi14": 39.6,
+   "pl": null,
+   "regras": [
+    {
+     "id": "queda_semana",
+     "texto": "Caiu 13,8% em 5 pregões"
+    },
+    {
+     "id": "queda_mes",
+     "texto": "Caiu 29,1% em 21 pregões"
+    },
+    {
+     "id": "abaixo_da_media",
+     "texto": "15,7% abaixo da média de 50 pregões"
+    }
+   ],
+   "pontos": 3,
+   "desde": "2026-12-30",
+   "noticias": [
+    {
+     "titulo": "Hapvida (HAPV3)",
+     "fonte": "trademap.com.br",
+     "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPa1RHNnV0bXg2U0tzOW1zY2lPbmNaUUR5bkM3QWRWMlp5c0N3WGZJNG1ROTFZQ1ZwWmtsYkhYVnh6aHo1TUNweFdCOExtMl8zVFdzMTRqbjJMRXozUzhOYnFnenlUNWlVcG5YRVpHYXR5ZmlkRERIUEVxUHZQTVN3WUVR?oc=5",
+     "data": "2026-12-23T22:37:32Z"
+    },
+    {
+     "titulo": "HAPV3 sobe 6,9% e Ibovespa avança 0,7% na bolsa hoje; MGLU3 cai 11%",
+     "fonte": "Visno Invest",
+     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQNDRLa3JZc3ZseUFBVUk0eENWNktycGVPMHRLWUItSFhWWXlGNy1WM2ZKUzhRQWpLODZoaU1LaDhUTzNGQW1oVEZvVjdBRWV3RU1acVVkZE9xRDNRSVJkWkhHUzVmT1cxeUtJaFI4emltb2Z0RjM1djc0ekMxYjNBdkMxdHZpN2k1TXJpWFJUWWJySEJNZlJJYnBNZVc1bUpa?oc=5",
+     "data": "2026-12-29T15:25:45Z"
+    },
+    {
+     "titulo": "AZEV3 recua 16,5% e HAPV3 sobe 7,5%; Ibovespa avança 0,7% hoje",
+     "fonte": "Visno Invest",
+     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQeV9DOXY3X0hfRFJfR3pVLWQ0eV9lc0ZuNXR2TDBpMllvY0hucTRIOG5EMThSNWpaVmxsNmhEZXU3R2d4SEwySFpmSURWSElfUWVRR0VmTVdkZWx5UjhvendFOXVUNm5yX18wNzFRZDJnTjBuZ1ZNVnNEeC10NGppZmltMzFpTDd6TktIQ1kzQ2FqYkVPNnp6bw?oc=5",
+     "data": "2026-12-29T16:30:53Z"
+    }
+   ]
+  },
+  {
+   "ticker": "MANA11",
+   "nome": "FII MANATI",
+   "tipo": "fii",
+   "preco": 8.27,
+   "var_dia": -2.71,
+   "var_semana": -0.12,
+   "var_mes": -3.07,
+   "min_52s": 7.77,
+   "max_52s": 9.53,
+   "dist_min_52s": 6.4,
+   "rsi14": 51.0,
+   "pl": null,
+   "regras": [
+    {
+     "id": "queda_dia",
+     "texto": "Caiu 2,7% no dia"
+    }
+   ],
+   "pontos": 1,
+   "desde": "2026-12-30",
+   "noticias": []
+  },
+  {
+   "ticker": "MCRE11",
+   "nome": "FII MAUA RE",
+   "tipo": "fii",
+   "preco": 6.49,
+   "var_dia": -2.41,
+   "var_semana": -4.14,
+   "var_mes": -5.44,
+   "min_52s": 6.24,
+   "max_52s": 9.87,
+   "dist_min_52s": 4.0,
+   "rsi14": 44.9,
+   "pl": null,
+   "regras": [
+    {
+     "id": "queda_dia",
+     "texto": "Caiu 2,4% no dia"
+    },
+    {
+     "id": "queda_semana",
+     "texto": "Caiu 4,1% em 5 pregões"
+    },
+    {
+     "id": "abaixo_da_media",
+     "texto": "5,9% abaixo da média de 50 pregões"
+    }
+   ],
+   "pontos": 3,
+   "desde": "2026-12-30",
+   "noticias": [
+    {
+     "titulo": "Fundo MCRE11 cria programa para recomprar até 10% das cotas",
+     "fonte": "Suno - Investimentos Inteligentes",
+     "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9yazJIaXN5aTFPNDdweTdtVWN4ajRDMmtEYUNNTG96SjhzLUhoTjVuS29aZW1Sb0FHUUhjY0dLOHR1a28zVnlja2l4ZDVhY2J6bjRsd0ttMk1udTBmeEdKeDZJSTB4ejhRY0hsa2d1Y090MzdfOFF0QjhB0gF_QVVfeXFMT09CaHNaTGhvQnl6ZzZ6bGRweHByZVJRalVhVWRjVUdUNkNXbWltZldEME1IeGd1Rm5sQWtRbDl4QmtRT1dqVTFRaGh2QkFEb25WU0JSa21SeWUteDRuazVIZTh6bkZBNjl5Z3NoQldCTXNadHlHMDcwUlJ0ZlhFOA?oc=5",
+     "data": "2026-12-24T18:16:10Z"
+    },
+    {
+     "titulo": "MCRE11 lança 1º programa de recompra e pode adquirir até 10% das cotas",
+     "fonte": "ativovirtual.com.br",
+     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNZ1prbHFTQ0tkQXhENjlPeEZQWGpQNzdfR3ZOc3lGQ1JIa2xELWFQR09qclVOTFY3STVuM1VtS1d3Nk1ZbWtzX0dxVmk2WGQ1cl91V3hFUllFTWh3WFMwYl85eE1vbzNHaXFMbUU5VzYzQjZGTE4xaWpBZ2kzdGxTTEc4b21aYlE5NzB5UWxNTkczWXNhOFh4NGNCTmZpUU9jNDR6SDNlM2RTLWZ5Tk1IQjlmOHN0UQ?oc=5",
+     "data": "2026-12-24T18:46:47Z"
+    },
+    {
+     "titulo": "MCRE11 aprova 1º programa de recompra de cotas",
+     "fonte": "Clube FII News",
+     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQRl9QOWJ1Y09zSDhieTYyWVB1N0FtZXMxQXBlVWZEZWFtclRpcV9KcFE3bk1nTm9xTXJYOE1hNVI2QU9KNTNxc2pVd2xXU2hxVmc0VFJHeWowbmNBc0FySzVpcG5DSTk5ZmEyZDZ2NVRsdW5PS1F2eEtjalR4TTZqWTB3R0hFRUJ1MlY2RUdHeXI?oc=5",
+     "data": "2026-12-24T00:16:00Z"
+    }
+   ]
+  },
+  {
+   "ticker": "CSNA3",
+   "nome": "CIA SIDERURGICA NACIONAL",
+   "tipo": "acao",
+   "preco": 3.13,
+   "var_dia": -2.19,
+   "var_semana": 2.29,
+   "var_mes": -19.54,
+   "min_52s": 2.46,
+   "max_52s": 11.32,
+   "dist_min_52s": 27.2,
+   "rsi14": 45.2,
+   "pl": null,
+   "regras": [
+    {
+     "id": "queda_mes",
+     "texto": "Caiu 19,5% em 21 pregões"
+    },
+    {
+     "id": "abaixo_da_media",
+     "texto": "18,8% abaixo da média de 50 pregões"
+    }
+   ],
+   "pontos": 2,
+   "desde": "2026-12-29",
+   "noticias": [
+    {
+     "titulo": "CSN (CSNA3)",
+     "fonte": "trademap.com.br",
+     "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFA1QlR0S2NCSDhBTURKOHAyTG83YXZ3QnFEQ1pvVjZ3cUZfYlNONlEtVlctNVJyYi1MbFFZcV9NemJCekVGZG11cmthZXh5ZDBRUWl5WVVsWUdkN2w1bDUyQUxRVURFeUFjZFhDUEI4OUZrU2xLc3V2MA?oc=5",
+     "data": "2026-12-23T22:38:37Z"
+    },
+    {
+     "titulo": "CSNA3 sobe 5,4% e PMAM3 cai 8,3% na bolsa hoje; Ibovespa recua 0,3%",
+     "fonte": "Visno Invest",
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOLVZSUkRTaTM3RnJ6a0Q5dkY1OWIxem90UEFURGJOM0lVdEFQaW9VV054UHRibGdCVjRldFBMQmFuRFVlR0RIWW9CM05TRW1weFlKRjhzSTdqYndiTWdhdU9CNVhRSFkyMUpfR0NuR3N5bE1jWl8teWNaRXF4YWNqUl9fcjh3SXAxMHBrXzJPNUN0Y01UczZFQXFqYk90NWM?oc=5",
+     "data": "2026-12-28T17:30:55Z"
+    },
+    {
+     "titulo": "CSN (CSNA3) Fecha Acordo para Vender Siderúrgica na Alemanha À Espanhola Megasa",
+     "fonte": "Forbes Brasil",
+     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNblh2aExjMXZEbnRDZF9XM2JFYVhfMzA4cExKZHc4bzRqWDN4N2hhQmpDZGFvUXFuSXByMlRjRTFmQmxub2Y3TUlfcWZibkxEQlhseVo5bGdqdlBLSWFDZmthcU5kY1NIa0M2VTNUcTg5QjE4cnNFSXRuZ3hwQXFjSThGb2NxczQtUXY4Q3NobWdkM3FfTGpEZU9yMTc1ZU5vSEhsemcxNUpVWEJYLXdSb2FTWFdoS0xlZ1BCdGJR?oc=5",
+     "data": "2026-12-24T17:02:07Z"
+    }
+   ]
+  },
+  {
+   "ticker": "SNEL11",
+   "nome": "FII SUNO EL",
+   "tipo": "fii",
+   "preco": 6.69,
+   "var_dia": -1.33,
+   "var_semana": 5.52,
+   "var_mes": -11.07,
+   "min_52s": 6.12,
+   "max_52s": 8.94,
+   "dist_min_52s": 9.3,
+   "rsi14": 48.6,
+   "pl": null,
+   "regras": [
+    {
+     "id": "queda_mes",
+     "texto": "Caiu 11,1% em 21 pregões"
+    }
+   ],
+   "pontos": 1,
+   "desde": "2026-12-29",
+   "noticias": [
+    {
+     "titulo": "SNEL11 sobe 3,75% na quarta-feira após pagamento de dividendos",
+     "fonte": "Fiis",
+     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPb01FRGlIY0VJVUZ3cmVpZTNCc1RTVG1EeDQ5dXpNeVdKR2VqSlNiVTNId0s3dTI1NEsybHpFbGVNN0cyUUJTN0VfT3N4N1A2RUJYajQ1c21HdzBsTEFjMll2eXUtVmY4ZjhRZjJrVHZreXNkUE5PaHZUT0JMQWdIWVVFX09UbDJKN0F6R3Q4T1JrWHJz?oc=5",
+     "data": "2026-12-24T16:10:59Z"
+    },
+    {
+     "titulo": "SNEL11 negocia abaixo do valor patrimonial: o que explica a desconfiança do mercado?",
+     "fonte": "O Petróleo",
+     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOaTEyVnFLbkUtX0VzajdqUnBNR1dvdE5rZ0tkeFdRNTBtMWNVU3N1MlV5T1BaY2pzNkdSRnpmTmliS3JZZGl2bVJPcS0wb240NzZpT3k1N2x5SndrLWp2Ymhza0o3NFpjd2FZZFR1d3o2aWg1dUF1YWlTOUpqUmhaUGVONGF1cjk4eDhZNzNubDlrYXNYTzJUT2dSektOeWpQZ283QlNjZWRNTmp3?oc=5",
+     "data": "2026-12-29T15:49:38Z"
+    },
+    {
+     "titulo": "SNEL11 sobe 2,86% e movimenta quase R$ 10 milhões em pregão de aversão a risco",
+     "fonte": "Fiis",
+     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQVEQybVVtSFpYTmlXdGZxZm5JVnBQeDdndDM4d21MM2d3NWdXeHJaZ0E3OTNhQnphYmZxeDk2LWlkMTlOUnE0eTl1Sy1BTmNOTUFkQ004eE9KdE1qbWwzQmJEU3lWNVlwLXQyNllVZ1NvcFhnVlY0Zl9KaXBydXVQSUVTS1p3WnVxVi0xanVTSlNHYTNaSUEyVkZJdW5qNzhqcnNxaUJJMUs2eHdZ?oc=5",
+     "data": "2026-12-28T23:26:32Z"
+    }
+   ]
+  },
+  {
+   "ticker": "LWSA3",
+   "nome": "LWSA S.A.",
+   "tipo": "acao",
+   "preco": 3.06,
+   "var_dia": -1.29,
+   "var_semana": -1.29,
+   "var_mes": -13.56,
+   "min_52s": 2.98,
+   "max_52s": 5.83,
+   "dist_min_52s": 2.7,
+   "rsi14": 41.4,
+   "pl": 13.8,
+   "regras": [
+    {
+     "id": "perto_minima_52s",
+     "texto": "A 2,7% da mínima de 52 semanas (R$ 2,98)"
+    },
+    {
+     "id": "abaixo_da_media",
+     "texto": "12,7% abaixo da média de 50 pregões"
+    }
+   ],
+   "pontos": 2,
+   "desde": "2026-12-28",
+   "noticias": [
+    {
+     "titulo": "LWSA lucra R$ 69 milhões no 4T25, acima das expectativas",
+     "fonte": "Nord Investimentos",
+     "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9IdUMySUhtLW9kWktUSzktLVdEeXlXTGF1QU02bzdoSjU4bnRKVS0tZ3pFTW9TUi1tT2U0V0tLY1hiR3NYb1BkLW4yY2FTNTZiM0hrRFgtb0xLM0hvUFdfOHcxRHRWUnNWSVdHWlNvazhwV3hpQTZLedIBfkFVX3lxTE5mWEw3Y2hDWHZLdENQR2N2TjFlOTMtVWRCbExYd25jNG5rVVhYR0VNaTBTcllJenl1djlnd0cyTmtGRWluMWVySzBwRkJBNV9fanhudF9FMXFIbDRObkhqQmhpc080MzZIR1JlUUgyT3lxZlJPOV9xN3dWNFNaZw?oc=5",
+     "data": "2026-12-29T06:07:49Z"
+    },
+    {
+     "titulo": "Locaweb (LWSA3)",
+     "fonte": "trademap.com.br",
+     "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBObXY0b0xfVllIdFBrRE9tTGRxM3VqXzdxS2ItV29GbkFjZ2E2aXZoVjhyNGsyZnVjeW1uY19nRFR5TGlJRmtUX1g2eUVjRklEX1ZCLUE0TzNtdkFSbUhKTnZGOEppaEY5MFhCYWk4NFZTWXBGUWhUdg?oc=5",
+     "data": "2026-12-23T21:04:00Z"
+    }
+   ]
+  },
+  {
+   "ticker": "SIMH3",
+   "nome": "SIMPAR S.A.",
+   "tipo": "acao",
+   "preco": 5.53,
+   "var_dia": -1.25,
+   "var_semana": 2.6,
+   "var_mes": -30.61,
+   "min_52s": 4.63,
+   "max_52s": 17.43,
+   "dist_min_52s": 19.4,
+   "rsi14": 44.0,
+   "pl": 17.8,
+   "regras": [
+    {
+     "id": "queda_mes",
+     "texto": "Caiu 30,6% em 21 pregões"
+    },
+    {
+     "id": "abaixo_da_media",
+     "texto": "21,4% abaixo da média de 50 pregões"
+    }
+   ],
+   "pontos": 2,
+   "desde": "2026-12-30",
+   "noticias": [
+    {
+     "titulo": "Simpar (SIMH3) muda acordo de R$ 1,8 bilhão por porto; veja como vai receber",
+     "fonte": "Suno - Investimentos Inteligentes",
+     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPNDhNaFlrVFVWVDhORnIyd3BZUElGY3dGUEVxRFNnQXNUSTJKZ0w1Q1VBUFg1OXF5RENxbVZYMkpseUJTWHFqRm02cjdFcEh3YTRBMkR4VWVmU0I4amJKQ3hKY3hPVlItWlNkYlhOSXRMZHhreFFNN0s2eVB3aG90Z2s3d9IBiAFBVV95cUxQRVUxczhIcHB5RUtZQ2FuWUZwdVZlUktkblM3MXdhMGNZYkVyUEcxazZsWkd4enRrX0tmMnVYS1pmVktrUjQwV2xDeUoyekhBemdyejVVQUNTbmdlV0xYaGJSNlZ1MV9nSlNmbzh4dGloTUNrZG1XN2I0ZE1xNGV0dmlkZlBMM3BX?oc=5",
+     "data": "2026-12-30T16:12:12Z"
+    },
+    {
+     "titulo": "Fato relevante Simpar (SIMH3): o que a venda da CS Porto Aratu muda no caixa",
+     "fonte": "ativovirtual.com.br",
+     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNaU1wUnVNU0pNdGlwTGkwQzJUUFNkcFd4cUJmUldveUF0SFlMOVlWcjJqTFF6aUZ4QTFLMHlzX3p6VHUyekxuNjBzMkxOV1pPdWlBMjhMY2V1MW0yY2tieWtsT1R6UHREZmVLOVJjOEVndlR1ZG01OG1aelBqT2lRRUNiM2loNk9ibDhFS3JoOVJpTDFCQUp4Zy1ucUZRMGMySDRCQV92cFJRcXk2R2V0VGZuODF2OG5tYnJQOA?oc=5",
+     "data": "2026-12-30T15:16:27Z"
+    },
+    {
+     "titulo": "Simpar (SIMH3) fecha aditivo para vender CS Porto Aratu por R$ 1,8 bi",
+     "fonte": "Visno Invest",
+     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQZlU0MUg3N3BZT1VkcGluLWRSU0V6RmhwUUxzRVZDT1NJRzZFSzRnZUkyU1lJNE9uUkZRYW55ZWFvektQYjlORFRlRmZfZVhoYnVvb244QjJuMWZWbEx3SDUzd3FJS0NFSWF1U2xiSW9nQkVUZG1XeXBjX2pac1lrNk1GMGpRaEItVWs0LV9RV0RNUG9RTFRaSVdTal9EaTE4WmhHQVNn?oc=5",
+     "data": "2026-12-29T10:06:27Z"
+    }
+   ]
+  },
+  {
+   "ticker": "CSAN3",
+   "nome": "COSAN S.A.",
+   "tipo": "acao",
+   "preco": 3.2,
+   "var_dia": -1.23,
+   "var_semana": -2.74,
+   "var_mes": -16.88,
+   "min_52s": 2.16,
+   "max_52s": 6.9,
+   "dist_min_52s": 48.1,
+   "rsi14": 46.8,
+   "pl": null,
+   "regras": [
+    {
+     "id": "queda_mes",
+     "texto": "Caiu 16,9% em 21 pregões"
+    }
+   ],
+   "pontos": 1,
+   "desde": "2026-12-30",
+   "noticias": [
+    {
+     "titulo": "Cosan (CSAN3): prejuízo diminui e holding avança na desalavancagem",
+     "fonte": "Nord Investimentos",
+     "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBvc2RBc0IzMUY0TUhyTHJUaVhVVzdqel9pWHlLSlZXUmkzRmJEZW9qN2d6TFZjUUpneHgxYmVpcTdVYVNWS1NLUXNXc19IOW5zWEx6bGZFQmRYSFJGMm9mX2NiOXp2RnZPbnJtRXltS2Fsb19Bb0JMcnlR0gF_QVVfeXFMUDhQQkFmV0d0MXJjZDhaMlJiQ3hDd21sbGoyZ29FZlNYdWJQWXJlTGhHUHF0SU1KTzcxNnp5MlI3N294d0JwdmxmR0FaZkQxSzFZeV9JdEJLWkFiVHZQZTFqMGZPdkVFYTVOWk82T3dZaUhKNE1vV045ZTdpWVFhRQ?oc=5",
+     "data": "2026-12-29T22:17:03Z"
+    },
+    {
+     "titulo": "RAIL3 e CSAN3: oportunidades agora ou risco disfarçado?",
+     "fonte": "Acionista.com.br",
+     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOeUprcktmSmVZam15RXlZeXMtSjY5T01BNy1BOG5DcmxCa2t4NTN4Z2JnRFhmRmZuaV9DM2kxMjd6WmpLYkFpdlZ1WUl6WE13ZkxLQ1R1dFJkZ2kxejJNV1pWU1k0eUJiZVZnOExBb3pLWjdua0piSWpXdGFITXFsTUM1Z1pIdw?oc=5",
+     "data": "2026-12-29T20:32:08Z"
+    },
+    {
+     "titulo": "IPOs em 2027: após retomada tímida, bancos veem obstáculos para novas estreias na B3",
+     "fonte": "InfoMoney",
+     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNbWJfQzBOZDlBdWV5T2o5RXRkTm92TVhacU1qdmtzeHZ1dGVhY19VN3BfYUR2MVd3TDh2bHZvRldGWU51Y2tLQWFYMTgxZlM3ZnY3aEM2VzIzTVNnS0otSlNLV3BnUllYSzBZMVNkVmRiYzZfeDlTbTFRMW1yaVg1dFdIdTRxT1BlTXQtbHcxN1oxczZUN1U0bE5UZ3R6OW1HY2QzQVVqNEZxTENmRzFnOTUxSk5MclFQalQzWW130gHDAUFVX3lxTE9PUTRNakxaVW9WMzZ5WERkNHRPdzVXTzFmVklrX2hFUlpzc0hnQ2dIOHlFSnpzVkpBTkZMUk9wa1BMeFF3REhlR3QzZlh1WVhUYXBYWDZoUXI3Zlpna1RPT2w5bEpHa2x4OXdKRlVHMUdSenlNSTBqZVZYalZvYVp6RHNkeEVRbFd0cTl6emVuYkFocnNpRXRfWmJiX0p4WFQyYnVYRG05UEhPalZJQUdZdXhBODM5LTI5X1NSWC13ci1qTQ?oc=5",
+     "data": "2026-12-28T17:00:00Z"
+    }
+   ]
+  },
+  {
+   "ticker": "RENT3",
+   "nome": "LOCALIZA RENT A CAR S.A.",
+   "tipo": "acao",
+   "preco": 28.01,
+   "var_dia": -0.92,
+   "var_semana": -1.98,
+   "var_mes": -17.77,
+   "min_52s": 26.21,
+   "max_52s": 54.87,
+   "dist_min_52s": 6.9,
+   "rsi14": 44.8,
+   "pl": 7.2,
+   "regras": [
+    {
+     "id": "queda_mes",
+     "texto": "Caiu 17,8% em 21 pregões"
+    },
+    {
+     "id": "abaixo_da_media",
+     "texto": "11,2% abaixo da média de 50 pregões"
+    }
+   ],
+   "pontos": 2,
+   "desde": "2026-12-28",
+   "noticias": [
+    {
+     "titulo": "Localiza (RENT3) confirma JCP de R$ 632,7 milhões; veja quem vai receber",
+     "fonte": "Suno - Investimentos Inteligentes",
+     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNOHN1ZDBOTTRWRUlOYm5rR04xYVktTW1oaklKRl9GbzVUNUphNG9QUmxiWWdjbnlpT3l4RmxhZ3l0Qk9TZE1SOWJIZy1uSVNQVTZfNEQ4aWZlclM1OHlLQTdLYldSWVpvWnhWZWswOEFtb3EtZWZ0MDk5Nm1FTzJ4Q2NkV0VfVG5JQkk0ME9XWUpIZw?oc=5",
+     "data": "2026-12-29T15:00:15Z"
+    },
+    {
+     "titulo": "Localiza (RENT3): Mantém JCP de R$ 0,581 por ação",
+     "fonte": "Acionista.com.br",
+     "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5LWngyMXV0VEJoOW5MNTNqWUNCaVRBYm04bHdzcEQ2eVlmRVYzU3dyVGd5dWZnOWIyM3llMkI1TjQ4Ym9UU3RVcV94MGIzMnNDRDhqTldmTk9jWjRmRTU2UDlaTGhNNENxenR2YW1OYi02RG1kUzFXUkR3?oc=5",
+     "data": "2026-12-28T08:00:00Z"
+    },
+    {
+     "titulo": "Radar corporativo de hoje (29/12) tem Totvs, Axia e Localiza",
+     "fonte": "ISTOÉ DINHEIRO",
+     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1jc1FfLWlHTHF2STg3QlFZMVEwdkRjLUVpYXNLM2kzbUQxeURQczB5aTJZb2lEQWJOc2FGSVVQVUVOMVZLOENQd0lxSWFETXZiWWVrbFAyQ2IxRUlCa1VZcVhZOUxUSnY3aGdudXU5WkRwOXU5QTV6YVMyaC0?oc=5",
+     "data": "2026-12-29T11:33:24Z"
+    }
+   ]
+  },
+  {
+   "ticker": "VALE3",
+   "nome": "VALE S.A.",
+   "tipo": "acao",
+   "preco": 54.36,
+   "var_dia": -0.88,
+   "var_semana": -2.49,
+   "var_mes": -4.95,
+   "min_52s": 54.19,
+   "max_52s": 91.62,
+   "dist_min_52s": 0.3,
+   "rsi14": 34.5,
+   "pl": 106.7,
+   "regras": [
+    {
+     "id": "perto_minima_52s",
+     "texto": "A 0,3% da mínima de 52 semanas (R$ 54,19)"
+    }
+   ],
+   "pontos": 1,
+   "desde": "2026-11-26",
+   "noticias": [
+    {
+     "titulo": "Vale (VALE3) tem preço-alvo de R$ 76 e previsão de dividendos menores",
+     "fonte": "ISTOÉ DINHEIRO",
+     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE93LVN1U2k4Mzg0bEdibDRacURnQnh4SnJabkhMRF9oYWV5eHk5U1d6ZFl3MWF3SzQ1OXVQUE43YmEzVGh4R3kzeFlJQldZNk5XdUJTS3I4bG0yX2d2V2JZdWFGNVlzeTB2aDdZY3VpeXJsYlY4?oc=5",
+     "data": "2026-12-28T11:32:00Z"
+    },
+    {
+     "titulo": "Vale (VALE3) vai pagar dividendos em 2027?",
+     "fonte": "Suno - Investimentos Inteligentes",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE95SnVIclZ0MWhGS2FWZEN5a0dXbjJUUGE1allVcFotY2ZIRk9oSUlRR04wclJ2VFRwZnY0b2daSUZZd0hsOVRDeGppa2xRWl9iZGpVV0VtZi1wX1Uya0JhUkxhVFkxZzJXUlJPV9IBckFVX3lxTE50U19qT0VLT25VQnkxdXEtcEZzeEs4bFRGVFYwVUx5NzZ1Q2lpeHRISWRTWUU1M2dMaHpIMFllWE16Q0xwNDlPTGRNN25xeWg1OExQakwtSk9NMWhXZUczMVEwZVdmWkNwYWI5Q1FuTEVHUQ?oc=5",
+     "data": "2026-12-26T13:00:10Z"
+    },
+    {
+     "titulo": "Vale (VALE3) pode surpreender em 2027? O que dizem os gráficos e os fundamentos",
+     "fonte": "InfoMoney",
+     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxORFlnSFBNTGhsdVo4Rkp6WTk0VHVsM3E5LVJac0x6M2xFRjd5SkhtLTF0WkZiYm8ydFlKeTJadFZpbnJwbC1KUkk5RGNIS0JKTGdDcm1QY2Q0V29uT251QlFVekNaVTF4cmNUc3FubHhsME1DUEFJSEVoaGJWQ3dRbkpNd2FPZHZKYlHSAY8BQVVfeXFMTkFiVl9jSUlUU0xYRzhFb1llaGNJUGxQT0N0QTFSLUdkSWdZUFpOWVBHOVQ4eDJBcjBDX3RCcTZUTTVZbkh1aDZMNFI3eUdMZ0F5dENTTmpRUExKaGFiTGtfV0JZM2MtT3ZtM1RmTjVDT3NkazV1bndnOXdtVlZ3MENYOG5PdWlJdTRtN1BHMFE?oc=5",
+     "data": "2026-12-26T18:18:12Z"
+    }
+   ]
+  },
+  {
+   "ticker": "CEAB3",
+   "nome": "CEA MODAS S.A.",
+   "tipo": "acao",
+   "preco": 6.88,
+   "var_dia": -0.86,
+   "var_semana": -6.78,
+   "var_mes": -16.0,
+   "min_52s": 6.31,
+   "max_52s": 14.57,
+   "dist_min_52s": 9.0,
+   "rsi14": 44.9,
+   "pl": 3.2,
+   "regras": [
+    {
+     "id": "queda_mes",
+     "texto": "Caiu 16,0% em 21 pregões"
+    },
+    {
+     "id": "abaixo_da_media",
+     "texto": "10,3% abaixo da média de 50 pregões"
+    }
+   ],
+   "pontos": 2,
+   "desde": "2026-12-28",
+   "noticias": [
+    {
+     "titulo": "Dividendos da semana: PPAR3 lidera com R$ 2,8327 por ação; 20 proventos",
+     "fonte": "Visno Invest",
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNbUtmTzV2VEVYMFA3MWMzaFF0emJSM0MzNG5sR3liRWpLdWU1V211UWhoMFRBN3NhaVViazFkNlJGMzdwZHNJWjVpWVp1ay1WYjBYY0ZkRmxvMjNaY0c2OE54RkFqNFh3dV8tUW8zbVJQcW9lU1FteWZlU2d0cm5TS1FBOURTTlZCZ1k3STBZVEZUbFE4NVdDbGFDcTZfZF9mOUF2dzBkQWM?oc=5",
+     "data": "2026-12-27T16:00:14Z"
+    }
+   ]
+  },
+  {
+   "ticker": "PGMN3",
+   "nome": "EMPREENDIMENTOS PAGUE MENOS S.A.",
+   "tipo": "acao",
+   "preco": 2.35,
+   "var_dia": -0.84,
+   "var_semana": -9.32,
+   "var_mes": -13.65,
+   "min_52s": 2.2,
+   "max_52s": 7.54,
+   "dist_min_52s": 7.0,
+   "rsi14": 43.8,
+   "pl": 4.7,
+   "regras": [
+    {
+     "id": "queda_semana",
+     "texto": "Caiu 9,3% em 5 pregões"
+    },
+    {
+     "id": "abaixo_da_media",
+     "texto": "13,8% abaixo da média de 50 pregões"
+    }
+   ],
+   "pontos": 2,
+   "desde": "2026-11-26",
+   "noticias": [
+    {
+     "titulo": "Fato relevante Pague Menos (PGMN3): o que a política de sigilo muda para o acionista",
+     "fonte": "ativovirtual.com.br",
+     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPYTUxSklkanRfbm5hM1h4RWF4Q3JQS3V1YjdGT1pqVFR5LU9NaXZvLUxIRTB5MEZXdmRTUjBTU19TMVhyY3l1SDJlbHlKNnVQXy0tYlZ0ajN6WXFEdGhxMjUzQzcxbEwxWXZqQjZValFUamJZdlFPVWxmOFlTYWpjQjJ4RWUzYXdkYmF4NWYtWlZ6eUZqM2cwV0NVVzFZa3NIVTliY1dyYWQ2Tk5sUkx3VlMySnpwRXUwc0duNUtfS20zUlZVdjFJ?oc=5",
+     "data": "2026-12-29T12:46:14Z"
+    },
+    {
+     "titulo": "Ibovespa fecha em alta de 0,6% (23/12); AZEV3 sobe 23,6% na B3",
+     "fonte": "Visno Invest",
+     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQTFo3SXc3WGJ2SG1oUDZ2RVMzVFFVcjFVMGhsa2dzSDRpQ0UxQ2lDdllxYkJQVzRBWXZ3U0JTR3hKc1BuclNJX2Z1Q3l2Q0ZZWGVTVnpGX25CZ25PYmNHQjFpSmpiVXBzZzhhWkU3ZUhBaDZiTnBleEZVSk5UU2hGSHpncEdJRmxpenVFeWhTeWZkODNwZ2Ftdg?oc=5",
+     "data": "2026-12-23T21:20:48Z"
+    }
+   ]
+  },
+  {
+   "ticker": "LREN3",
+   "nome": "LOJAS RENNER S.A.",
+   "tipo": "acao",
+   "preco": 8.52,
+   "var_dia": -0.7,
+   "var_semana": -3.4,
+   "var_mes": -16.12,
+   "min_52s": 8.35,
+   "max_52s": 16.25,
+   "dist_min_52s": 2.0,
+   "rsi14": 41.7,
+   "pl": 5.7,
+   "regras": [
+    {
+     "id": "queda_mes",
+     "texto": "Caiu 16,1% em 21 pregões"
+    },
+    {
+     "id": "perto_minima_52s",
+     "texto": "A 2,0% da mínima de 52 semanas (R$ 8,35)"
+    },
+    {
+     "id": "abaixo_da_media",
+     "texto": "11,9% abaixo da média de 50 pregões"
     }
    ],
    "pontos": 3,
@@ -40,65 +703,34 @@
    "noticias": []
   },
   {
-   "ticker": "MGLU3",
-   "nome": "MAGAZINE LUIZA S.A.",
-   "tipo": "acao",
-   "preco": 8.08,
-   "var_dia": -19.76,
-   "var_semana": -9.72,
-   "var_mes": -16.27,
-   "min_52s": 3.76,
-   "max_52s": 13.93,
-   "dist_min_52s": 114.9,
-   "rsi14": 45.0,
-   "pl": null,
-   "regras": [
-    {
-     "id": "queda_dia",
-     "texto": "Caiu 19,8% no dia"
-    },
-    {
-     "id": "queda_semana",
-     "texto": "Caiu 9,7% em 5 pregões"
-    },
-    {
-     "id": "queda_mes",
-     "texto": "Caiu 16,3% em 21 pregões"
-    }
-   ],
-   "pontos": 3,
-   "desde": "2026-12-29",
-   "noticias": []
-  },
-  {
    "ticker": "BRKM5",
    "nome": "BRASKEM S.A.",
    "tipo": "acao",
-   "preco": 1.64,
-   "var_dia": -9.89,
-   "var_semana": -6.29,
-   "var_mes": -24.42,
+   "preco": 1.63,
+   "var_dia": -0.61,
+   "var_semana": -8.43,
+   "var_mes": -19.7,
    "min_52s": 1.59,
    "max_52s": 13.78,
-   "dist_min_52s": 3.1,
-   "rsi14": 31.6,
+   "dist_min_52s": 2.5,
+   "rsi14": 31.4,
    "pl": null,
    "regras": [
     {
-     "id": "queda_dia",
-     "texto": "Caiu 9,9% no dia"
+     "id": "queda_semana",
+     "texto": "Caiu 8,4% em 5 pregões"
     },
     {
      "id": "queda_mes",
-     "texto": "Caiu 24,4% em 21 pregões"
+     "texto": "Caiu 19,7% em 21 pregões"
     },
     {
      "id": "perto_minima_52s",
-     "texto": "A 3,1% da mínima de 52 semanas (R$ 1,59)"
+     "texto": "A 2,5% da mínima de 52 semanas (R$ 1,59)"
     },
     {
      "id": "abaixo_da_media",
-     "texto": "37,6% abaixo da média de 50 pregões"
+     "texto": "36,7% abaixo da média de 50 pregões"
     }
    ],
    "pontos": 4,
@@ -106,258 +738,88 @@
    "noticias": []
   },
   {
-   "ticker": "DIRR3",
-   "nome": "DIRECIONAL ENGENHARIA S.A.",
+   "ticker": "BBAS3",
+   "nome": "BCO BRASIL S.A.",
    "tipo": "acao",
-   "preco": 8.82,
-   "var_dia": -5.36,
-   "var_semana": -0.21,
-   "var_mes": -6.14,
-   "min_52s": 7.79,
-   "max_52s": 16.94,
-   "dist_min_52s": 13.2,
-   "rsi14": 52.1,
-   "pl": 5.6,
+   "preco": 14.83,
+   "var_dia": -0.6,
+   "var_semana": -0.67,
+   "var_mes": -12.25,
+   "min_52s": 14.02,
+   "max_52s": 27.81,
+   "dist_min_52s": 5.8,
+   "rsi14": 41.9,
+   "pl": 7.7,
    "regras": [
-    {
-     "id": "queda_dia",
-     "texto": "Caiu 5,4% no dia"
-    }
-   ],
-   "pontos": 1,
-   "desde": "2026-12-29",
-   "noticias": []
-  },
-  {
-   "ticker": "LIGT3",
-   "nome": "LIGHT S.A.",
-   "tipo": "acao",
-   "preco": 2.34,
-   "var_dia": -4.49,
-   "var_semana": -10.69,
-   "var_mes": -15.83,
-   "min_52s": 2.3,
-   "max_52s": 5.9,
-   "dist_min_52s": 1.7,
-   "rsi14": 38.5,
-   "pl": 0.4,
-   "regras": [
-    {
-     "id": "queda_dia",
-     "texto": "Caiu 4,5% no dia"
-    },
-    {
-     "id": "queda_semana",
-     "texto": "Caiu 10,7% em 5 pregões"
-    },
-    {
-     "id": "queda_mes",
-     "texto": "Caiu 15,8% em 21 pregões"
-    },
-    {
-     "id": "perto_minima_52s",
-     "texto": "A 1,7% da mínima de 52 semanas (R$ 2,30)"
-    },
     {
      "id": "abaixo_da_media",
-     "texto": "15,7% abaixo da média de 50 pregões"
-    }
-   ],
-   "pontos": 5,
-   "desde": "2026-12-29",
-   "noticias": []
-  },
-  {
-   "ticker": "BBDC4",
-   "nome": "BCO BRADESCO S.A.",
-   "tipo": "acao",
-   "preco": 14.02,
-   "var_dia": -2.23,
-   "var_semana": 0.86,
-   "var_mes": -9.44,
-   "min_52s": 13.44,
-   "max_52s": 23,
-   "dist_min_52s": 4.3,
-   "rsi14": 48.5,
-   "pl": 5.7,
-   "regras": [
-    {
-     "id": "perto_minima_52s",
-     "texto": "A 4,3% da mínima de 52 semanas (R$ 13,44)"
+     "texto": "11,1% abaixo da média de 50 pregões"
     }
    ],
    "pontos": 1,
-   "desde": "2026-12-29",
-   "noticias": []
-  },
-  {
-   "ticker": "BBDC3",
-   "nome": "BCO BRADESCO S.A.",
-   "tipo": "acao",
-   "preco": 12.9,
-   "var_dia": -1.98,
-   "var_semana": 2.05,
-   "var_mes": -6.8,
-   "min_52s": 12.33,
-   "max_52s": 20.24,
-   "dist_min_52s": 4.6,
-   "rsi14": 50.3,
-   "pl": 5.2,
-   "regras": [
-    {
-     "id": "perto_minima_52s",
-     "texto": "A 4,6% da mínima de 52 semanas (R$ 12,33)"
-    }
-   ],
-   "pontos": 1,
-   "desde": "2026-12-29",
+   "desde": "2026-12-30",
    "noticias": []
   },
   {
    "ticker": "NATU3",
    "nome": "NATURA COSMETICOS S.A.",
    "tipo": "acao",
-   "preco": 3.83,
-   "var_dia": -1.03,
-   "var_semana": -9.46,
-   "var_mes": -26.35,
+   "preco": 3.81,
+   "var_dia": -0.52,
+   "var_semana": -7.75,
+   "var_mes": -21.6,
    "min_52s": 3.71,
    "max_52s": 11.15,
-   "dist_min_52s": 3.2,
-   "rsi14": 35.5,
-   "pl": null,
-   "regras": [
-    {
-     "id": "queda_semana",
-     "texto": "Caiu 9,5% em 5 pregões"
-    },
-    {
-     "id": "queda_mes",
-     "texto": "Caiu 26,3% em 21 pregões"
-    },
-    {
-     "id": "perto_minima_52s",
-     "texto": "A 3,2% da mínima de 52 semanas (R$ 3,71)"
-    },
-    {
-     "id": "abaixo_da_media",
-     "texto": "24,0% abaixo da média de 50 pregões"
-    }
-   ],
-   "pontos": 4,
-   "desde": "2026-11-26",
-   "noticias": []
-  },
-  {
-   "ticker": "SNEL11",
-   "nome": "FII SUNO EL",
-   "tipo": "fii",
-   "preco": 6.78,
-   "var_dia": -0.73,
-   "var_semana": 7.11,
-   "var_mes": -8.07,
-   "min_52s": 6.12,
-   "max_52s": 8.94,
-   "dist_min_52s": 10.8,
-   "rsi14": 51.7,
+   "dist_min_52s": 2.7,
+   "rsi14": 35.2,
    "pl": null,
    "regras": [
     {
      "id": "queda_mes",
-     "texto": "Caiu 8,1% em 21 pregões"
-    }
-   ],
-   "pontos": 1,
-   "desde": "2026-12-29",
-   "noticias": []
-  },
-  {
-   "ticker": "VALE3",
-   "nome": "VALE S.A.",
-   "tipo": "acao",
-   "preco": 54.84,
-   "var_dia": -0.69,
-   "var_semana": -0.33,
-   "var_mes": -6.62,
-   "min_52s": 54.19,
-   "max_52s": 91.62,
-   "dist_min_52s": 1.2,
-   "rsi14": 36.3,
-   "pl": 107.6,
-   "regras": [
-    {
-     "id": "perto_minima_52s",
-     "texto": "A 1,2% da mínima de 52 semanas (R$ 54,19)"
-    }
-   ],
-   "pontos": 1,
-   "desde": "2026-11-26",
-   "noticias": []
-  },
-  {
-   "ticker": "TRXF11",
-   "nome": "FII TRX REAL",
-   "tipo": "fii",
-   "preco": 47.18,
-   "var_dia": -0.67,
-   "var_semana": 0.38,
-   "var_mes": -11.77,
-   "min_52s": 46.43,
-   "max_52s": 97.4,
-   "dist_min_52s": 1.6,
-   "rsi14": 28.9,
-   "pl": null,
-   "regras": [
-    {
-     "id": "queda_mes",
-     "texto": "Caiu 11,8% em 21 pregões"
+     "texto": "Caiu 21,6% em 21 pregões"
     },
     {
      "id": "perto_minima_52s",
-     "texto": "A 1,6% da mínima de 52 semanas (R$ 46,43)"
-    },
-    {
-     "id": "rsi_baixo",
-     "texto": "RSI 14 em 28,9"
+     "texto": "A 2,7% da mínima de 52 semanas (R$ 3,71)"
     },
     {
      "id": "abaixo_da_media",
-     "texto": "16,7% abaixo da média de 50 pregões"
-    }
-   ],
-   "pontos": 4,
-   "desde": "2026-11-26",
-   "noticias": []
-  },
-  {
-   "ticker": "BRAP4",
-   "nome": "BRADESPAR S.A.",
-   "tipo": "acao",
-   "preco": 14.84,
-   "var_dia": -0.54,
-   "var_semana": -0.6,
-   "var_mes": -12.09,
-   "min_52s": 14.67,
-   "max_52s": 25.63,
-   "dist_min_52s": 1.2,
-   "rsi14": 29.7,
-   "pl": 18.8,
-   "regras": [
-    {
-     "id": "perto_minima_52s",
-     "texto": "A 1,2% da mínima de 52 semanas (R$ 14,67)"
-    },
-    {
-     "id": "rsi_baixo",
-     "texto": "RSI 14 em 29,7"
-    },
-    {
-     "id": "abaixo_da_media",
-     "texto": "12,5% abaixo da média de 50 pregões"
+     "texto": "23,4% abaixo da média de 50 pregões"
     }
    ],
    "pontos": 3,
-   "desde": "2026-12-29",
+   "desde": "2026-11-26",
+   "noticias": []
+  },
+  {
+   "ticker": "KLBN11",
+   "nome": "KLABIN S.A.",
+   "tipo": "acao",
+   "preco": 14.13,
+   "var_dia": -0.14,
+   "var_semana": 2.32,
+   "var_mes": -15.99,
+   "min_52s": 13.48,
+   "max_52s": 21.25,
+   "dist_min_52s": 4.8,
+   "rsi14": 36.1,
+   "pl": null,
+   "regras": [
+    {
+     "id": "queda_mes",
+     "texto": "Caiu 16,0% em 21 pregões"
+    },
+    {
+     "id": "perto_minima_52s",
+     "texto": "A 4,8% da mínima de 52 semanas (R$ 13,48)"
+    },
+    {
+     "id": "abaixo_da_media",
+     "texto": "13,6% abaixo da média de 50 pregões"
+    }
+   ],
+   "pontos": 3,
+   "desde": "2026-11-27",
    "noticias": []
   },
   {
@@ -384,271 +846,13 @@
    "noticias": []
   },
   {
-   "ticker": "LWSA3",
-   "nome": "LWSA S.A.",
-   "tipo": "acao",
-   "preco": 3.1,
-   "var_dia": 0,
-   "var_semana": 2.65,
-   "var_mes": -9.88,
-   "min_52s": 2.98,
-   "max_52s": 5.83,
-   "dist_min_52s": 4.0,
-   "rsi14": 43.1,
-   "pl": 13.9,
-   "regras": [
-    {
-     "id": "perto_minima_52s",
-     "texto": "A 4,0% da mínima de 52 semanas (R$ 2,98)"
-    },
-    {
-     "id": "abaixo_da_media",
-     "texto": "12,6% abaixo da média de 50 pregões"
-    }
-   ],
-   "pontos": 2,
-   "desde": "2026-12-28",
-   "noticias": []
-  },
-  {
-   "ticker": "MOVI3",
-   "nome": "MOVIDA PARTICIPACOES SA",
-   "tipo": "acao",
-   "preco": 5.5,
-   "var_dia": 0,
-   "var_semana": 1.76,
-   "var_mes": -10.43,
-   "min_52s": 5.34,
-   "max_52s": 20.48,
-   "dist_min_52s": 3.0,
-   "rsi14": 46.7,
-   "pl": 4,
-   "regras": [
-    {
-     "id": "perto_minima_52s",
-     "texto": "A 3,0% da mínima de 52 semanas (R$ 5,34)"
-    },
-    {
-     "id": "abaixo_da_media",
-     "texto": "22,9% abaixo da média de 50 pregões"
-    }
-   ],
-   "pontos": 2,
-   "desde": "2026-11-26",
-   "noticias": []
-  },
-  {
-   "ticker": "RENT3",
-   "nome": "LOCALIZA RENT A CAR S.A.",
-   "tipo": "acao",
-   "preco": 28.27,
-   "var_dia": 0.18,
-   "var_semana": 0.84,
-   "var_mes": -14.84,
-   "min_52s": 26.21,
-   "max_52s": 54.87,
-   "dist_min_52s": 7.9,
-   "rsi14": 46.0,
-   "pl": 7.2,
-   "regras": [
-    {
-     "id": "abaixo_da_media",
-     "texto": "11,5% abaixo da média de 50 pregões"
-    }
-   ],
-   "pontos": 1,
-   "desde": "2026-12-28",
-   "noticias": []
-  },
-  {
-   "ticker": "POMO4",
-   "nome": "MARCOPOLO S.A.",
-   "tipo": "acao",
-   "preco": 3.08,
-   "var_dia": 0.33,
-   "var_semana": 4.02,
-   "var_mes": -12.65,
-   "min_52s": 2.98,
-   "max_52s": 7.14,
-   "dist_min_52s": 3.4,
-   "rsi14": 42.4,
-   "pl": 3.9,
-   "regras": [
-    {
-     "id": "perto_minima_52s",
-     "texto": "A 3,4% da mínima de 52 semanas (R$ 2,98)"
-    },
-    {
-     "id": "abaixo_da_media",
-     "texto": "13,3% abaixo da média de 50 pregões"
-    }
-   ],
-   "pontos": 2,
-   "desde": "2026-12-28",
-   "noticias": []
-  },
-  {
-   "ticker": "RAPT4",
-   "nome": "RANDONCORP S.A.",
-   "tipo": "acao",
-   "preco": 3.72,
-   "var_dia": 0.54,
-   "var_semana": 3.05,
-   "var_mes": -9.71,
-   "min_52s": 3.35,
-   "max_52s": 8.33,
-   "dist_min_52s": 11.0,
-   "rsi14": 43.0,
-   "pl": null,
-   "regras": [
-    {
-     "id": "abaixo_da_media",
-     "texto": "15,6% abaixo da média de 50 pregões"
-    }
-   ],
-   "pontos": 1,
-   "desde": "2026-12-29",
-   "noticias": []
-  },
-  {
-   "ticker": "VGHF11",
-   "nome": "FII VALOR HE",
-   "tipo": "fii",
-   "preco": 3.96,
-   "var_dia": 1.02,
-   "var_semana": 7.03,
-   "var_mes": 0.51,
-   "min_52s": 3.66,
-   "max_52s": 7.29,
-   "dist_min_52s": 8.2,
-   "rsi14": 49.8,
-   "pl": null,
-   "regras": [
-    {
-     "id": "abaixo_da_media",
-     "texto": "6,7% abaixo da média de 50 pregões"
-    }
-   ],
-   "pontos": 1,
-   "desde": "2026-11-25",
-   "noticias": []
-  },
-  {
-   "ticker": "DXCO3",
-   "nome": "DEXCO S.A.",
-   "tipo": "acao",
-   "preco": 4.2,
-   "var_dia": 1.2,
-   "var_semana": -2.33,
-   "var_mes": -19.85,
-   "min_52s": 4.03,
-   "max_52s": 8.47,
-   "dist_min_52s": 4.2,
-   "rsi14": 34.1,
-   "pl": null,
-   "regras": [
-    {
-     "id": "queda_mes",
-     "texto": "Caiu 19,8% em 21 pregões"
-    },
-    {
-     "id": "perto_minima_52s",
-     "texto": "A 4,2% da mínima de 52 semanas (R$ 4,03)"
-    },
-    {
-     "id": "abaixo_da_media",
-     "texto": "18,8% abaixo da média de 50 pregões"
-    }
-   ],
-   "pontos": 3,
-   "desde": "2026-12-28",
-   "noticias": []
-  },
-  {
-   "ticker": "CEAB3",
-   "nome": "CEA MODAS S.A.",
-   "tipo": "acao",
-   "preco": 6.94,
-   "var_dia": 1.46,
-   "var_semana": -2.84,
-   "var_mes": -10.07,
-   "min_52s": 6.31,
-   "max_52s": 14.57,
-   "dist_min_52s": 10.0,
-   "rsi14": 45.8,
-   "pl": 3.2,
-   "regras": [
-    {
-     "id": "abaixo_da_media",
-     "texto": "10,5% abaixo da média de 50 pregões"
-    }
-   ],
-   "pontos": 1,
-   "desde": "2026-12-28",
-   "noticias": []
-  },
-  {
-   "ticker": "LREN3",
-   "nome": "LOJAS RENNER S.A.",
-   "tipo": "acao",
-   "preco": 8.58,
-   "var_dia": 1.54,
-   "var_semana": -1.85,
-   "var_mes": -12.33,
-   "min_52s": 8.35,
-   "max_52s": 16.25,
-   "dist_min_52s": 2.8,
-   "rsi14": 42.7,
-   "pl": 5.8,
-   "regras": [
-    {
-     "id": "perto_minima_52s",
-     "texto": "A 2,8% da mínima de 52 semanas (R$ 8,35)"
-    },
-    {
-     "id": "abaixo_da_media",
-     "texto": "12,1% abaixo da média de 50 pregões"
-    }
-   ],
-   "pontos": 2,
-   "desde": "2026-12-28",
-   "noticias": []
-  },
-  {
-   "ticker": "VIVA3",
-   "nome": "VIVARA PARTICIPAÇOES S.A",
-   "tipo": "acao",
-   "preco": 14.1,
-   "var_dia": 1.73,
-   "var_semana": -1.33,
-   "var_mes": -14.75,
-   "min_52s": 13.68,
-   "max_52s": 33.52,
-   "dist_min_52s": 3.1,
-   "rsi14": 36.6,
-   "pl": 6.4,
-   "regras": [
-    {
-     "id": "perto_minima_52s",
-     "texto": "A 3,1% da mínima de 52 semanas (R$ 13,68)"
-    },
-    {
-     "id": "abaixo_da_media",
-     "texto": "20,5% abaixo da média de 50 pregões"
-    }
-   ],
-   "pontos": 2,
-   "desde": "2026-11-26",
-   "noticias": []
-  },
-  {
    "ticker": "KLBN4",
    "nome": "KLABIN S.A.",
    "tipo": "acao",
    "preco": 2.84,
-   "var_dia": 1.79,
-   "var_semana": 2.9,
-   "var_mes": -16.72,
+   "var_dia": 0,
+   "var_semana": 2.16,
+   "var_mes": -15.48,
    "min_52s": 2.7,
    "max_52s": 4.21,
    "dist_min_52s": 5.2,
@@ -657,361 +861,675 @@
    "regras": [
     {
      "id": "queda_mes",
-     "texto": "Caiu 16,7% em 21 pregões"
+     "texto": "Caiu 15,5% em 21 pregões"
     },
     {
      "id": "abaixo_da_media",
-     "texto": "13,3% abaixo da média de 50 pregões"
+     "texto": "12,8% abaixo da média de 50 pregões"
     }
    ],
    "pontos": 2,
    "desde": "2026-11-27",
    "noticias": []
-  },
-  {
-   "ticker": "KLBN11",
-   "nome": "KLABIN S.A.",
-   "tipo": "acao",
-   "preco": 14.15,
-   "var_dia": 1.8,
-   "var_semana": 3.06,
-   "var_mes": -16.52,
-   "min_52s": 13.48,
-   "max_52s": 21.25,
-   "dist_min_52s": 5.0,
-   "rsi14": 36.4,
-   "pl": null,
-   "regras": [
-    {
-     "id": "queda_mes",
-     "texto": "Caiu 16,5% em 21 pregões"
-    },
-    {
-     "id": "perto_minima_52s",
-     "texto": "A 5,0% da mínima de 52 semanas (R$ 13,48)"
-    },
-    {
-     "id": "abaixo_da_media",
-     "texto": "13,9% abaixo da média de 50 pregões"
-    }
-   ],
-   "pontos": 3,
-   "desde": "2026-11-27",
-   "noticias": []
-  },
-  {
-   "ticker": "CSNA3",
-   "nome": "CIA SIDERURGICA NACIONAL",
-   "tipo": "acao",
-   "preco": 3.2,
-   "var_dia": 1.91,
-   "var_semana": 15.52,
-   "var_mes": -14.44,
-   "min_52s": 2.46,
-   "max_52s": 11.32,
-   "dist_min_52s": 30.1,
-   "rsi14": 47.0,
-   "pl": null,
-   "regras": [
-    {
-     "id": "abaixo_da_media",
-     "texto": "18,2% abaixo da média de 50 pregões"
-    }
-   ],
-   "pontos": 1,
-   "desde": "2026-12-29",
-   "noticias": []
-  },
-  {
-   "ticker": "MRVE3",
-   "nome": "MRV ENGENHARIA E PARTICIPACOES S.A.",
-   "tipo": "acao",
-   "preco": 4.63,
-   "var_dia": 1.98,
-   "var_semana": -2.94,
-   "var_mes": -13.13,
-   "min_52s": 3.85,
-   "max_52s": 10.53,
-   "dist_min_52s": 20.3,
-   "rsi14": 42.2,
-   "pl": null,
-   "regras": [
-    {
-     "id": "abaixo_da_media",
-     "texto": "12,3% abaixo da média de 50 pregões"
-    }
-   ],
-   "pontos": 1,
-   "desde": "2026-12-28",
-   "noticias": []
-  },
-  {
-   "ticker": "PGMN3",
-   "nome": "EMPREENDIMENTOS PAGUE MENOS S.A.",
-   "tipo": "acao",
-   "preco": 2.37,
-   "var_dia": 2.16,
-   "var_semana": -3.72,
-   "var_mes": -4.08,
-   "min_52s": 2.2,
-   "max_52s": 7.54,
-   "dist_min_52s": 7.9,
-   "rsi14": 44.6,
-   "pl": 4.8,
-   "regras": [
-    {
-     "id": "abaixo_da_media",
-     "texto": "14,4% abaixo da média de 50 pregões"
-    }
-   ],
-   "pontos": 1,
-   "desde": "2026-11-26",
-   "noticias": []
-  },
-  {
-   "ticker": "AZZA3",
-   "nome": "AZZAS 2154 S.A.",
-   "tipo": "acao",
-   "preco": 14.1,
-   "var_dia": 2.17,
-   "var_semana": 1.44,
-   "var_mes": -16.77,
-   "min_52s": 13.29,
-   "max_52s": 28.86,
-   "dist_min_52s": 6.1,
-   "rsi14": 45.3,
-   "pl": 8.6,
-   "regras": [
-    {
-     "id": "queda_mes",
-     "texto": "Caiu 16,8% em 21 pregões"
-    },
-    {
-     "id": "abaixo_da_media",
-     "texto": "13,5% abaixo da média de 50 pregões"
-    }
-   ],
-   "pontos": 2,
-   "desde": "2026-12-29",
-   "noticias": []
-  },
-  {
-   "ticker": "BRAV3",
-   "nome": "BRAVA ENERGIA S.A.",
-   "tipo": "acao",
-   "preco": 11.2,
-   "var_dia": 2.47,
-   "var_semana": 6.67,
-   "var_mes": -15.41,
-   "min_52s": 10.1,
-   "max_52s": 22.28,
-   "dist_min_52s": 10.9,
-   "rsi14": 40.1,
-   "pl": null,
-   "regras": [
-    {
-     "id": "queda_mes",
-     "texto": "Caiu 15,4% em 21 pregões"
-    },
-    {
-     "id": "abaixo_da_media",
-     "texto": "22,5% abaixo da média de 50 pregões"
-    }
-   ],
-   "pontos": 2,
-   "desde": "2026-12-29",
-   "noticias": []
-  }
- ],
- "cotacoes": [
-  {
-   "ticker": "AZEV3",
-   "nome": "AZEVEDO E TRAVASSOS S.A.",
-   "tipo": "acao",
-   "preco": 10.05,
-   "var_dia": -27.17,
-   "var_semana": -7.12,
-   "var_mes": -33.0
-  },
-  {
-   "ticker": "MGLU3",
-   "nome": "MAGAZINE LUIZA S.A.",
-   "tipo": "acao",
-   "preco": 8.08,
-   "var_dia": -19.76,
-   "var_semana": -9.72,
-   "var_mes": -16.27
-  },
-  {
-   "ticker": "BRKM5",
-   "nome": "BRASKEM S.A.",
-   "tipo": "acao",
-   "preco": 1.64,
-   "var_dia": -9.89,
-   "var_semana": -6.29,
-   "var_mes": -24.42
-  },
-  {
-   "ticker": "DIRR3",
-   "nome": "DIRECIONAL ENGENHARIA S.A.",
-   "tipo": "acao",
-   "preco": 8.82,
-   "var_dia": -5.36,
-   "var_semana": -0.21,
-   "var_mes": -6.14
-  },
-  {
-   "ticker": "LIGT3",
-   "nome": "LIGHT S.A.",
-   "tipo": "acao",
-   "preco": 2.34,
-   "var_dia": -4.49,
-   "var_semana": -10.69,
-   "var_mes": -15.83
-  },
-  {
-   "ticker": "VAMO3",
-   "nome": "VAMOS LOCAÇÃO DE CAMINHÕES. MÁQUINAS E EQUIP. S.A.",
-   "tipo": "acao",
-   "preco": 2.75,
-   "var_dia": -3.17,
-   "var_semana": 9.64,
-   "var_mes": -5.62
-  },
-  {
-   "ticker": "BEEF3",
-   "nome": "MINERVA S.A.",
-   "tipo": "acao",
-   "preco": 3.62,
-   "var_dia": -2.69,
-   "var_semana": -7.42,
-   "var_mes": -6.94
   },
   {
    "ticker": "BBDC4",
    "nome": "BCO BRADESCO S.A.",
    "tipo": "acao",
    "preco": 14.02,
-   "var_dia": -2.23,
+   "var_dia": 0,
    "var_semana": 0.86,
-   "var_mes": -9.44
+   "var_mes": -10.79,
+   "min_52s": 13.44,
+   "max_52s": 23,
+   "dist_min_52s": 4.3,
+   "rsi14": 48.5,
+   "pl": 5.7,
+   "regras": [
+    {
+     "id": "perto_minima_52s",
+     "texto": "A 4,3% da mínima de 52 semanas (R$ 13,44)"
+    }
+   ],
+   "pontos": 1,
+   "desde": "2026-12-29",
+   "noticias": []
   },
   {
-   "ticker": "BBDC3",
-   "nome": "BCO BRADESCO S.A.",
-   "tipo": "acao",
-   "preco": 12.9,
-   "var_dia": -1.98,
-   "var_semana": 2.05,
-   "var_mes": -6.8
-  },
-  {
-   "ticker": "NATU3",
-   "nome": "NATURA COSMETICOS S.A.",
-   "tipo": "acao",
-   "preco": 3.83,
-   "var_dia": -1.03,
-   "var_semana": -9.46,
-   "var_mes": -26.35
-  },
-  {
-   "ticker": "MULT3",
-   "nome": "MULTIPLAN - EMPREEND IMOBILIARIOS S.A.",
-   "tipo": "acao",
-   "preco": 27.79,
-   "var_dia": -0.93,
-   "var_semana": 2.22,
-   "var_mes": -2.61
-  },
-  {
-   "ticker": "CSMG3",
-   "nome": "CIA SANEAMENTO DE MINAS GERAIS-COPASA MG",
-   "tipo": "acao",
-   "preco": 56.68,
-   "var_dia": -0.82,
-   "var_semana": -3.79,
-   "var_mes": -10.4
-  },
-  {
-   "ticker": "SNEL11",
-   "nome": "FII SUNO EL",
+   "ticker": "CPHG11",
+   "nome": "FII CPHG",
    "tipo": "fii",
-   "preco": 6.78,
-   "var_dia": -0.73,
-   "var_semana": 7.11,
-   "var_mes": -8.07
+   "preco": 10,
+   "var_dia": 0,
+   "var_semana": null,
+   "var_mes": null,
+   "min_52s": 10,
+   "max_52s": 10,
+   "dist_min_52s": 0.0,
+   "rsi14": null,
+   "pl": null,
+   "regras": [
+    {
+     "id": "perto_minima_52s",
+     "texto": "A 0,0% da mínima de 52 semanas (R$ 10,00)"
+    }
+   ],
+   "pontos": 1,
+   "desde": "2026-12-30",
+   "noticias": []
   },
   {
-   "ticker": "VALE3",
-   "nome": "VALE S.A.",
-   "tipo": "acao",
-   "preco": 54.84,
-   "var_dia": -0.69,
-   "var_semana": -0.33,
-   "var_mes": -6.62
+   "ticker": "VGHF11",
+   "nome": "FII VALOR HE",
+   "tipo": "fii",
+   "preco": 3.96,
+   "var_dia": 0,
+   "var_semana": 3.12,
+   "var_mes": -4.51,
+   "min_52s": 3.66,
+   "max_52s": 7.29,
+   "dist_min_52s": 8.2,
+   "rsi14": 49.8,
+   "pl": null,
+   "regras": [
+    {
+     "id": "abaixo_da_media",
+     "texto": "5,9% abaixo da média de 50 pregões"
+    }
+   ],
+   "pontos": 1,
+   "desde": "2026-11-25",
+   "noticias": []
   },
+  {
+   "ticker": "POMO4",
+   "nome": "MARCOPOLO S.A.",
+   "tipo": "acao",
+   "preco": 3.09,
+   "var_dia": 0.32,
+   "var_semana": 2.67,
+   "var_mes": -16.07,
+   "min_52s": 2.98,
+   "max_52s": 7.14,
+   "dist_min_52s": 3.7,
+   "rsi14": 43.1,
+   "pl": 3.9,
+   "regras": [
+    {
+     "id": "queda_mes",
+     "texto": "Caiu 16,1% em 21 pregões"
+    },
+    {
+     "id": "perto_minima_52s",
+     "texto": "A 3,7% da mínima de 52 semanas (R$ 2,98)"
+    },
+    {
+     "id": "abaixo_da_media",
+     "texto": "12,3% abaixo da média de 50 pregões"
+    }
+   ],
+   "pontos": 3,
+   "desde": "2026-12-28",
+   "noticias": []
+  },
+  {
+   "ticker": "TOTS3",
+   "nome": "TOTVS S.A.",
+   "tipo": "acao",
+   "preco": 31.56,
+   "var_dia": 0.45,
+   "var_semana": -0.75,
+   "var_mes": -15.35,
+   "min_52s": 26.5,
+   "max_52s": 48,
+   "dist_min_52s": 19.1,
+   "rsi14": 45.4,
+   "pl": 13.1,
+   "regras": [
+    {
+     "id": "queda_mes",
+     "texto": "Caiu 15,3% em 21 pregões"
+    }
+   ],
+   "pontos": 1,
+   "desde": "2026-12-30",
+   "noticias": []
+  },
+  {
+   "ticker": "MOVI3",
+   "nome": "MOVIDA PARTICIPACOES SA",
+   "tipo": "acao",
+   "preco": 5.53,
+   "var_dia": 0.55,
+   "var_semana": -1.17,
+   "var_mes": -19.58,
+   "min_52s": 5.34,
+   "max_52s": 20.48,
+   "dist_min_52s": 3.6,
+   "rsi14": 47.1,
+   "pl": 4.0,
+   "regras": [
+    {
+     "id": "queda_mes",
+     "texto": "Caiu 19,6% em 21 pregões"
+    },
+    {
+     "id": "perto_minima_52s",
+     "texto": "A 3,6% da mínima de 52 semanas (R$ 5,34)"
+    },
+    {
+     "id": "abaixo_da_media",
+     "texto": "20,4% abaixo da média de 50 pregões"
+    }
+   ],
+   "pontos": 3,
+   "desde": "2026-11-26",
+   "noticias": []
+  },
+  {
+   "ticker": "ALPA4",
+   "nome": "ALPARGATAS S.A.",
+   "tipo": "acao",
+   "preco": 9.64,
+   "var_dia": 0.63,
+   "var_semana": -7.75,
+   "var_mes": -29.58,
+   "min_52s": 9.37,
+   "max_52s": 18.68,
+   "dist_min_52s": 2.9,
+   "rsi14": 28.4,
+   "pl": 9.5,
+   "regras": [
+    {
+     "id": "queda_mes",
+     "texto": "Caiu 29,6% em 21 pregões"
+    },
+    {
+     "id": "perto_minima_52s",
+     "texto": "A 2,9% da mínima de 52 semanas (R$ 9,37)"
+    },
+    {
+     "id": "rsi_baixo",
+     "texto": "RSI 14 em 28,4"
+    },
+    {
+     "id": "abaixo_da_media",
+     "texto": "24,3% abaixo da média de 50 pregões"
+    }
+   ],
+   "pontos": 4,
+   "desde": "2026-12-30",
+   "noticias": []
+  },
+  {
+   "ticker": "TFCO4",
+   "nome": "TRACK & FIELD CO S.A.",
+   "tipo": "acao",
+   "preco": 8.91,
+   "var_dia": 0.68,
+   "var_semana": -1.33,
+   "var_mes": -14.33,
+   "min_52s": 8.52,
+   "max_52s": 17.94,
+   "dist_min_52s": 4.6,
+   "rsi14": 38.6,
+   "pl": 8.9,
+   "regras": [
+    {
+     "id": "perto_minima_52s",
+     "texto": "A 4,6% da mínima de 52 semanas (R$ 8,52)"
+    },
+    {
+     "id": "abaixo_da_media",
+     "texto": "12,5% abaixo da média de 50 pregões"
+    }
+   ],
+   "pontos": 2,
+   "desde": "2026-12-30",
+   "noticias": []
+  }
+ ],
+ "cotacoes": [
   {
    "ticker": "TRXF11",
    "nome": "FII TRX REAL",
    "tipo": "fii",
-   "preco": 47.18,
-   "var_dia": -0.67,
-   "var_semana": 0.38,
-   "var_mes": -11.77
+   "preco": 44.55,
+   "var_dia": -5.57,
+   "var_semana": -6.41,
+   "var_mes": -20.64
   },
   {
-   "ticker": "BRAP4",
-   "nome": "BRADESPAR S.A.",
+   "ticker": "BRAV3",
+   "nome": "BRAVA ENERGIA S.A.",
    "tipo": "acao",
-   "preco": 14.84,
-   "var_dia": -0.54,
-   "var_semana": -0.6,
-   "var_mes": -12.09
+   "preco": 10.64,
+   "var_dia": -5,
+   "var_semana": -3.1,
+   "var_mes": -20.95
+  },
+  {
+   "ticker": "LIGT3",
+   "nome": "LIGHT S.A.",
+   "tipo": "acao",
+   "preco": 2.25,
+   "var_dia": -3.85,
+   "var_semana": -13.46,
+   "var_mes": -16.67
+  },
+  {
+   "ticker": "HAPV3",
+   "nome": "HAPVIDA PARTICIPACOES E INVESTIMENTOS SA",
+   "tipo": "acao",
+   "preco": 5.07,
+   "var_dia": -3.43,
+   "var_semana": -13.78,
+   "var_mes": -29.09
+  },
+  {
+   "ticker": "MANA11",
+   "nome": "FII MANATI",
+   "tipo": "fii",
+   "preco": 8.27,
+   "var_dia": -2.71,
+   "var_semana": -0.12,
+   "var_mes": -3.07
   },
   {
    "ticker": "MCRE11",
    "nome": "FII MAUA RE",
    "tipo": "fii",
-   "preco": 6.65,
-   "var_dia": -0.45,
-   "var_semana": 1.53,
-   "var_mes": -0.83
+   "preco": 6.49,
+   "var_dia": -2.41,
+   "var_semana": -4.14,
+   "var_mes": -5.44
   },
   {
-   "ticker": "CURY3",
-   "nome": "CURY CONSTRUTORA E INCORPORADORA S.A.",
+   "ticker": "CSNA3",
+   "nome": "CIA SIDERURGICA NACIONAL",
    "tipo": "acao",
-   "preco": 26.59,
-   "var_dia": -0.26,
-   "var_semana": 0.26,
-   "var_mes": -6.44
+   "preco": 3.13,
+   "var_dia": -2.19,
+   "var_semana": 2.29,
+   "var_mes": -19.54
   },
   {
-   "ticker": "RBVA11",
-   "nome": "FII RIOB VA",
-   "tipo": "fii",
-   "preco": 7.62,
-   "var_dia": -0.26,
-   "var_semana": 2.56,
-   "var_mes": -1.85
+   "ticker": "SMFT3",
+   "nome": "SMARTFIT ESCOLA DE GINÁSTICA E DANÇA S.A.",
+   "tipo": "acao",
+   "preco": 20,
+   "var_dia": -1.48,
+   "var_semana": -0.25,
+   "var_mes": -1.56
   },
   {
-   "ticker": "CPTS11",
-   "nome": "FII CAPI SEC",
+   "ticker": "SNEL11",
+   "nome": "FII SUNO EL",
    "tipo": "fii",
    "preco": 6.69,
-   "var_dia": -0.15,
-   "var_semana": 4.86,
-   "var_mes": 0.17
+   "var_dia": -1.33,
+   "var_semana": 5.52,
+   "var_mes": -11.07
   },
   {
-   "ticker": "FIQE3",
-   "nome": "UNIFIQUE TELECOMUNICAÇÕES S.A.",
+   "ticker": "LWSA3",
+   "nome": "LWSA S.A.",
    "tipo": "acao",
-   "preco": 7.09,
+   "preco": 3.06,
+   "var_dia": -1.29,
+   "var_semana": -1.29,
+   "var_mes": -13.56
+  },
+  {
+   "ticker": "SIMH3",
+   "nome": "SIMPAR S.A.",
+   "tipo": "acao",
+   "preco": 5.53,
+   "var_dia": -1.25,
+   "var_semana": 2.6,
+   "var_mes": -30.61
+  },
+  {
+   "ticker": "CSAN3",
+   "nome": "COSAN S.A.",
+   "tipo": "acao",
+   "preco": 3.2,
+   "var_dia": -1.23,
+   "var_semana": -2.74,
+   "var_mes": -16.88
+  },
+  {
+   "ticker": "PCAR3",
+   "nome": "CIA BRASILEIRA DE DISTRIBUICAO",
+   "tipo": "acao",
+   "preco": 4.15,
+   "var_dia": -1.19,
+   "var_semana": 2.47,
+   "var_mes": 14.96
+  },
+  {
+   "ticker": "PETR4",
+   "nome": "PETROLEO BRASILEIRO S.A. PETROBRAS",
+   "tipo": "acao",
+   "preco": 41.67,
+   "var_dia": -1.04,
+   "var_semana": 2.82,
+   "var_mes": 4.43
+  },
+  {
+   "ticker": "BMGB4",
+   "nome": "BANCO BMG S.A.",
+   "tipo": "acao",
+   "preco": 4.85,
+   "var_dia": -1.02,
+   "var_semana": -0.61,
+   "var_mes": -7.09
+  },
+  {
+   "ticker": "GARE11",
+   "nome": "FII GUARDIAN",
+   "tipo": "fii",
+   "preco": 8.07,
+   "var_dia": -0.98,
+   "var_semana": 3.07,
+   "var_mes": -1.66
+  },
+  {
+   "ticker": "RENT3",
+   "nome": "LOCALIZA RENT A CAR S.A.",
+   "tipo": "acao",
+   "preco": 28.01,
+   "var_dia": -0.92,
+   "var_semana": -1.98,
+   "var_mes": -17.77
+  },
+  {
+   "ticker": "XPML11",
+   "nome": "FII XP MALLS",
+   "tipo": "fii",
+   "preco": 91.5,
+   "var_dia": -0.92,
+   "var_semana": 4.19,
+   "var_mes": 2.34
+  },
+  {
+   "ticker": "VALE3",
+   "nome": "VALE S.A.",
+   "tipo": "acao",
+   "preco": 54.36,
+   "var_dia": -0.88,
+   "var_semana": -2.49,
+   "var_mes": -4.95
+  },
+  {
+   "ticker": "CEAB3",
+   "nome": "CEA MODAS S.A.",
+   "tipo": "acao",
+   "preco": 6.88,
+   "var_dia": -0.86,
+   "var_semana": -6.78,
+   "var_mes": -16.0
+  },
+  {
+   "ticker": "GGBR4",
+   "nome": "GERDAU S.A.",
+   "tipo": "acao",
+   "preco": 25.32,
+   "var_dia": -0.86,
+   "var_semana": 3.39,
+   "var_mes": -2.2
+  },
+  {
+   "ticker": "BPAC11",
+   "nome": "BCO BTG PACTUAL S.A.",
+   "tipo": "acao",
+   "preco": 54.69,
+   "var_dia": -0.85,
+   "var_semana": -0.92,
+   "var_mes": -9.26
+  },
+  {
+   "ticker": "PETR3",
+   "nome": "PETROLEO BRASILEIRO S.A. PETROBRAS",
+   "tipo": "acao",
+   "preco": 47.17,
+   "var_dia": -0.84,
+   "var_semana": 3.09,
+   "var_mes": 4.12
+  },
+  {
+   "ticker": "PGMN3",
+   "nome": "EMPREENDIMENTOS PAGUE MENOS S.A.",
+   "tipo": "acao",
+   "preco": 2.35,
+   "var_dia": -0.84,
+   "var_semana": -9.32,
+   "var_mes": -13.65
+  },
+  {
+   "ticker": "SAUD3",
+   "nome": "BRADSAUDE S.A.",
+   "tipo": "acao",
+   "preco": 14.16,
+   "var_dia": -0.84,
+   "var_semana": -5.35,
+   "var_mes": -8.73
+  },
+  {
+   "ticker": "GOAU4",
+   "nome": "METALURGICA GERDAU S.A.",
+   "tipo": "acao",
+   "preco": 11.5,
+   "var_dia": -0.78,
+   "var_semana": 4.36,
+   "var_mes": -1.12
+  },
+  {
+   "ticker": "ALZR11",
+   "nome": "FII ALIANZA",
+   "tipo": "fii",
+   "preco": 9.78,
+   "var_dia": -0.71,
+   "var_semana": 2.41,
+   "var_mes": -0.23
+  },
+  {
+   "ticker": "LREN3",
+   "nome": "LOJAS RENNER S.A.",
+   "tipo": "acao",
+   "preco": 8.52,
+   "var_dia": -0.7,
+   "var_semana": -3.4,
+   "var_mes": -16.12
+  },
+  {
+   "ticker": "ANIM3",
+   "nome": "ANIMA HOLDING S.A.",
+   "tipo": "acao",
+   "preco": 2.86,
+   "var_dia": -0.69,
+   "var_semana": 0.0,
+   "var_mes": -5.3
+  },
+  {
+   "ticker": "BRKM5",
+   "nome": "BRASKEM S.A.",
+   "tipo": "acao",
+   "preco": 1.63,
+   "var_dia": -0.61,
+   "var_semana": -8.43,
+   "var_mes": -19.7
+  },
+  {
+   "ticker": "JSAF11",
+   "nome": "FII JS A FIN",
+   "tipo": "fii",
+   "preco": 6.49,
+   "var_dia": -0.61,
+   "var_semana": 1.72,
+   "var_mes": -2.71
+  },
+  {
+   "ticker": "BBAS3",
+   "nome": "BCO BRASIL S.A.",
+   "tipo": "acao",
+   "preco": 14.83,
+   "var_dia": -0.6,
+   "var_semana": -0.67,
+   "var_mes": -12.25
+  },
+  {
+   "ticker": "COGN3",
+   "nome": "COGNA EDUCAÇÃO S.A.",
+   "tipo": "acao",
+   "preco": 1.7,
+   "var_dia": -0.58,
+   "var_semana": -3.95,
+   "var_mes": -13.27
+  },
+  {
+   "ticker": "RADL3",
+   "nome": "RAIA DROGASIL S.A.",
+   "tipo": "acao",
+   "preco": 15.95,
+   "var_dia": -0.56,
+   "var_semana": -0.75,
+   "var_mes": -5.61
+  },
+  {
+   "ticker": "TIMS3",
+   "nome": "TIM S.A.",
+   "tipo": "acao",
+   "preco": 21.8,
+   "var_dia": -0.55,
+   "var_semana": 0.88,
+   "var_mes": -0.03
+  },
+  {
+   "ticker": "UGPA3",
+   "nome": "ULTRAPAR PARTICIPACOES S.A.",
+   "tipo": "acao",
+   "preco": 32.99,
+   "var_dia": -0.54,
+   "var_semana": 2.77,
+   "var_mes": 1.6
+  },
+  {
+   "ticker": "NATU3",
+   "nome": "NATURA COSMETICOS S.A.",
+   "tipo": "acao",
+   "preco": 3.81,
+   "var_dia": -0.52,
+   "var_semana": -7.75,
+   "var_mes": -21.6
+  },
+  {
+   "ticker": "CXSE3",
+   "nome": "CAIXA SEGURIDADE PARTICIPAÇÕES S.A.",
+   "tipo": "acao",
+   "preco": 19.16,
+   "var_dia": -0.47,
+   "var_semana": 1.91,
+   "var_mes": -6.63
+  },
+  {
+   "ticker": "ITUB3",
+   "nome": "ITAU UNIBANCO HOLDING S.A.",
+   "tipo": "acao",
+   "preco": 44.34,
+   "var_dia": -0.43,
+   "var_semana": 1.46,
+   "var_mes": -4.7
+  },
+  {
+   "ticker": "GGRC11",
+   "nome": "FII GGR ZAG",
+   "tipo": "fii",
+   "preco": 8.28,
+   "var_dia": -0.36,
+   "var_semana": 1.35,
+   "var_mes": -2.32
+  },
+  {
+   "ticker": "MXRF11",
+   "nome": "FII MAXI REN",
+   "tipo": "fii",
+   "preco": 8.89,
+   "var_dia": -0.34,
+   "var_semana": 3.49,
+   "var_mes": 0.28
+  },
+  {
+   "ticker": "BTHF11",
+   "nome": "FII BTHF",
+   "tipo": "fii",
+   "preco": 7.86,
+   "var_dia": -0.25,
+   "var_semana": 1.42,
+   "var_mes": -3.39
+  },
+  {
+   "ticker": "AXIA3",
+   "nome": "AXIA ENERGIA S.A.",
+   "tipo": "acao",
+   "preco": 49.55,
+   "var_dia": -0.24,
+   "var_semana": -0.84,
+   "var_mes": -2.21
+  },
+  {
+   "ticker": "USIM5",
+   "nome": "USINAS SID DE MINAS GERAIS S.A.-USIMINAS",
+   "tipo": "acao",
+   "preco": 4.61,
+   "var_dia": -0.22,
+   "var_semana": 1.99,
+   "var_mes": -7.06
+  },
+  {
+   "ticker": "EQTL3",
+   "nome": "EQUATORIAL S.A.",
+   "tipo": "acao",
+   "preco": 34.77,
+   "var_dia": -0.2,
+   "var_semana": -2.25,
+   "var_mes": -9.13
+  },
+  {
+   "ticker": "VBBR3",
+   "nome": "VIBRA ENERGIA S.A.",
+   "tipo": "acao",
+   "preco": 33.62,
+   "var_dia": -0.18,
+   "var_semana": 3.67,
+   "var_mes": -1.61
+  },
+  {
+   "ticker": "KLBN11",
+   "nome": "KLABIN S.A.",
+   "tipo": "acao",
+   "preco": 14.13,
    "var_dia": -0.14,
-   "var_semana": 0.71,
-   "var_mes": 2.75
+   "var_semana": 2.32,
+   "var_mes": -15.99
+  },
+  {
+   "ticker": "BTCI11",
+   "nome": "FII BTG CRI",
+   "tipo": "fii",
+   "preco": 7.88,
+   "var_dia": -0.13,
+   "var_semana": 4.51,
+   "var_mes": -5.57
+  },
+  {
+   "ticker": "ALOS3",
+   "nome": "ALLOS S.A",
+   "tipo": "acao",
+   "preco": 27.45,
+   "var_dia": -0.11,
+   "var_semana": 0.88,
+   "var_mes": -3.79
   },
   {
    "ticker": "IVBP11",
@@ -1023,31 +1541,67 @@
    "var_mes": null
   },
   {
-   "ticker": "ITUB4",
-   "nome": "ITAU UNIBANCO HOLDING S.A.",
+   "ticker": "PRIO3",
+   "nome": "PRIO S.A.",
    "tipo": "acao",
-   "preco": 39.32,
-   "var_dia": -0.05,
-   "var_semana": 2.42,
-   "var_mes": -7.58
+   "preco": 59.9,
+   "var_dia": -0.08,
+   "var_semana": 7.25,
+   "var_mes": -3.28
   },
   {
-   "ticker": "ABEV3",
-   "nome": "AMBEV S.A.",
+   "ticker": "BBDC4",
+   "nome": "BCO BRADESCO S.A.",
    "tipo": "acao",
-   "preco": 15.03,
+   "preco": 14.02,
    "var_dia": 0,
-   "var_semana": 1.01,
-   "var_mes": -6.22
+   "var_semana": 0.86,
+   "var_mes": -10.79
   },
   {
-   "ticker": "LWSA3",
-   "nome": "LWSA S.A.",
-   "tipo": "acao",
-   "preco": 3.1,
+   "ticker": "CPHG11",
+   "nome": "FII CPHG",
+   "tipo": "fii",
+   "preco": 10,
    "var_dia": 0,
-   "var_semana": 2.65,
-   "var_mes": -9.88
+   "var_semana": null,
+   "var_mes": null
+  },
+  {
+   "ticker": "CPTS11",
+   "nome": "FII CAPI SEC",
+   "tipo": "fii",
+   "preco": 6.69,
+   "var_dia": 0,
+   "var_semana": 2.76,
+   "var_mes": -2.14
+  },
+  {
+   "ticker": "ISAE4",
+   "nome": "ISA ENERGIA BRASIL S.A",
+   "tipo": "acao",
+   "preco": 26.08,
+   "var_dia": 0,
+   "var_semana": -0.72,
+   "var_mes": -1.62
+  },
+  {
+   "ticker": "KLBN4",
+   "nome": "KLABIN S.A.",
+   "tipo": "acao",
+   "preco": 2.84,
+   "var_dia": 0,
+   "var_semana": 2.16,
+   "var_mes": -15.48
+  },
+  {
+   "ticker": "KNSC11",
+   "nome": "FII KINEA SC",
+   "tipo": "fii",
+   "preco": 8.63,
+   "var_dia": 0,
+   "var_semana": 5.5,
+   "var_mes": 2.84
   },
   {
    "ticker": "MIDW11",
@@ -1059,715 +1613,427 @@
    "var_mes": 1.84
   },
   {
-   "ticker": "MOVI3",
-   "nome": "MOVIDA PARTICIPACOES SA",
-   "tipo": "acao",
-   "preco": 5.5,
-   "var_dia": 0,
-   "var_semana": 1.76,
-   "var_mes": -10.43
-  },
-  {
-   "ticker": "SBSP3",
-   "nome": "CIA SANEAMENTO BASICO EST SAO PAULO",
-   "tipo": "acao",
-   "preco": 27.51,
-   "var_dia": 0,
-   "var_semana": -0.58,
-   "var_mes": -9.36
-  },
-  {
-   "ticker": "ENEV3",
-   "nome": "ENEVA S.A",
-   "tipo": "acao",
-   "preco": 26.66,
-   "var_dia": 0.15,
-   "var_semana": -0.74,
-   "var_mes": -7.17
-  },
-  {
-   "ticker": "CBAV3",
-   "nome": "COMPANHIA BRASILEIRA DE ALUMÍNIO",
-   "tipo": "acao",
-   "preco": 11.48,
-   "var_dia": 0.17,
-   "var_semana": 0.09,
-   "var_mes": 0.61
-  },
-  {
-   "ticker": "RENT3",
-   "nome": "LOCALIZA RENT A CAR S.A.",
-   "tipo": "acao",
-   "preco": 28.27,
-   "var_dia": 0.18,
-   "var_semana": 0.84,
-   "var_mes": -14.84
-  },
-  {
-   "ticker": "BMGB4",
-   "nome": "BANCO BMG S.A.",
-   "tipo": "acao",
-   "preco": 4.9,
-   "var_dia": 0.2,
-   "var_semana": 1.87,
-   "var_mes": -4.85
-  },
-  {
-   "ticker": "GGRC11",
-   "nome": "FII GGR ZAG",
+   "ticker": "VGHF11",
+   "nome": "FII VALOR HE",
    "tipo": "fii",
-   "preco": 8.31,
-   "var_dia": 0.24,
-   "var_semana": 3.62,
-   "var_mes": 0.85
-  },
-  {
-   "ticker": "PCAR3",
-   "nome": "CIA BRASILEIRA DE DISTRIBUICAO",
-   "tipo": "acao",
-   "preco": 4.2,
-   "var_dia": 0.24,
-   "var_semana": 3.96,
-   "var_mes": 16.02
-  },
-  {
-   "ticker": "FLRY3",
-   "nome": "FLEURY S.A.",
-   "tipo": "acao",
-   "preco": 21.69,
-   "var_dia": 0.28,
-   "var_semana": -0.64,
-   "var_mes": -9.72
-  },
-  {
-   "ticker": "RDOR3",
-   "nome": "REDE DOR SÃO LUIZ S.A.",
-   "tipo": "acao",
-   "preco": 36.73,
-   "var_dia": 0.3,
-   "var_semana": 1.6,
-   "var_mes": -5.81
-  },
-  {
-   "ticker": "ITSA4",
-   "nome": "ITAUSA S.A.",
-   "tipo": "acao",
-   "preco": 12.9,
-   "var_dia": 0.31,
-   "var_semana": 1.74,
-   "var_mes": -7.66
-  },
-  {
-   "ticker": "WEGE3",
-   "nome": "WEG S.A.",
-   "tipo": "acao",
-   "preco": 47.29,
-   "var_dia": 0.32,
-   "var_semana": 0.11,
-   "var_mes": -7.78
-  },
-  {
-   "ticker": "POMO4",
-   "nome": "MARCOPOLO S.A.",
-   "tipo": "acao",
-   "preco": 3.08,
-   "var_dia": 0.33,
-   "var_semana": 4.02,
-   "var_mes": -12.65
-  },
-  {
-   "ticker": "B3SA3",
-   "nome": "B3 S.A. - BRASIL. BOLSA. BALCÃO",
-   "tipo": "acao",
-   "preco": 15.36,
-   "var_dia": 0.39,
-   "var_semana": 0.85,
-   "var_mes": -4.95
-  },
-  {
-   "ticker": "MOTV3",
-   "nome": "MOTIVA INFRAESTRUTURA DE MOBILIDADE S.A.",
-   "tipo": "acao",
-   "preco": 15.87,
-   "var_dia": 0.44,
-   "var_semana": 1.82,
-   "var_mes": -8.29
-  },
-  {
-   "ticker": "EMBJ3",
-   "nome": "EMBRAER S.A.",
-   "tipo": "acao",
-   "preco": 114.51,
-   "var_dia": 0.49,
-   "var_semana": 2.67,
-   "var_mes": 8.1
+   "preco": 3.96,
+   "var_dia": 0,
+   "var_semana": 3.12,
+   "var_mes": -4.51
   },
   {
    "ticker": "KNCR11",
    "nome": "FII KINEA RI",
    "tipo": "fii",
-   "preco": 104.31,
-   "var_dia": 0.52,
-   "var_semana": 2.62,
-   "var_mes": 1.51
+   "preco": 104.32,
+   "var_dia": 0.01,
+   "var_semana": 1.97,
+   "var_mes": 1.37
   },
   {
-   "ticker": "RAPT4",
-   "nome": "RANDONCORP S.A.",
+   "ticker": "WEGE3",
+   "nome": "WEG S.A.",
    "tipo": "acao",
-   "preco": 3.72,
-   "var_dia": 0.54,
-   "var_semana": 3.05,
-   "var_mes": -9.71
-  },
-  {
-   "ticker": "ENGI11",
-   "nome": "ENERGISA S.A.",
-   "tipo": "acao",
-   "preco": 49.38,
-   "var_dia": 0.59,
-   "var_semana": -1.5,
-   "var_mes": -7.86
-  },
-  {
-   "ticker": "RBRX11",
-   "nome": "FII RBRX PAX",
-   "tipo": "fii",
-   "preco": 6.4,
-   "var_dia": 0.63,
-   "var_semana": 7.74,
-   "var_mes": -0.52
-  },
-  {
-   "ticker": "ALOS3",
-   "nome": "ALLOS S.A",
-   "tipo": "acao",
-   "preco": 27.48,
-   "var_dia": 0.7,
-   "var_semana": 2.24,
-   "var_mes": -0.08
-  },
-  {
-   "ticker": "HFOF11",
-   "nome": "FII HTOPFOF3",
-   "tipo": "fii",
-   "preco": 5.55,
-   "var_dia": 0.73,
-   "var_semana": 1.65,
-   "var_mes": -2.15
-  },
-  {
-   "ticker": "BTHF11",
-   "nome": "FII BTHF",
-   "tipo": "fii",
-   "preco": 7.88,
-   "var_dia": 0.77,
-   "var_semana": 5.63,
-   "var_mes": -1.47
-  },
-  {
-   "ticker": "ALZR11",
-   "nome": "FII ALIANZA",
-   "tipo": "fii",
-   "preco": 9.85,
-   "var_dia": 0.82,
-   "var_semana": 4.68,
-   "var_mes": 3.74
-  },
-  {
-   "ticker": "CMIG4",
-   "nome": "CIA ENERGETICA DE MINAS GERAIS - CEMIG",
-   "tipo": "acao",
-   "preco": 10.89,
-   "var_dia": 0.83,
-   "var_semana": -1.26,
-   "var_mes": -1.88
-  },
-  {
-   "ticker": "VXXV11",
-   "nome": "FII VX XVI",
-   "tipo": "fii",
-   "preco": 830,
-   "var_dia": 0.85,
-   "var_semana": 0.61,
-   "var_mes": null
-  },
-  {
-   "ticker": "MXRF11",
-   "nome": "FII MAXI REN",
-   "tipo": "fii",
-   "preco": 8.92,
-   "var_dia": 1.02,
-   "var_semana": 5.69,
-   "var_mes": 3.75
-  },
-  {
-   "ticker": "VGHF11",
-   "nome": "FII VALOR HE",
-   "tipo": "fii",
-   "preco": 3.96,
-   "var_dia": 1.02,
-   "var_semana": 7.03,
-   "var_mes": 0.51
-  },
-  {
-   "ticker": "EQTL3",
-   "nome": "EQUATORIAL S.A.",
-   "tipo": "acao",
-   "preco": 34.84,
-   "var_dia": 1.04,
-   "var_semana": -0.17,
-   "var_mes": -7.19
-  },
-  {
-   "ticker": "AUAU3",
-   "nome": "UNIÃO PET PARTICIPAÇÕES S.A.",
-   "tipo": "acao",
-   "preco": 4.83,
-   "var_dia": 1.05,
-   "var_semana": 3.58,
-   "var_mes": 8.08
-  },
-  {
-   "ticker": "CPLE3",
-   "nome": "CIA PARANAENSE DE ENERGIA - COPEL",
-   "tipo": "acao",
-   "preco": 15.18,
-   "var_dia": 1.07,
-   "var_semana": 2.02,
-   "var_mes": -4.25
-  },
-  {
-   "ticker": "JSAF11",
-   "nome": "FII JS A FIN",
-   "tipo": "fii",
-   "preco": 6.53,
-   "var_dia": 1.08,
-   "var_semana": 5.49,
-   "var_mes": -1.08
-  },
-  {
-   "ticker": "BPAC11",
-   "nome": "BCO BTG PACTUAL S.A.",
-   "tipo": "acao",
-   "preco": 55.16,
-   "var_dia": 1.1,
-   "var_semana": 1.87,
-   "var_mes": -6.57
-  },
-  {
-   "ticker": "AXIA3",
-   "nome": "AXIA ENERGIA S.A.",
-   "tipo": "acao",
-   "preco": 49.67,
-   "var_dia": 1.12,
-   "var_semana": 2.58,
-   "var_mes": 1.85
-  },
-  {
-   "ticker": "PETR4",
-   "nome": "PETROLEO BRASILEIRO S.A. PETROBRAS",
-   "tipo": "acao",
-   "preco": 42.11,
-   "var_dia": 1.15,
-   "var_semana": 6.15,
-   "var_mes": 2.96
-  },
-  {
-   "ticker": "DXCO3",
-   "nome": "DEXCO S.A.",
-   "tipo": "acao",
-   "preco": 4.2,
-   "var_dia": 1.2,
-   "var_semana": -2.33,
-   "var_mes": -19.85
-  },
-  {
-   "ticker": "PETR3",
-   "nome": "PETROLEO BRASILEIRO S.A. PETROBRAS",
-   "tipo": "acao",
-   "preco": 47.57,
-   "var_dia": 1.26,
-   "var_semana": 6.09,
-   "var_mes": 1.71
-  },
-  {
-   "ticker": "RAIL3",
-   "nome": "RUMO S.A.",
-   "tipo": "acao",
-   "preco": 15.81,
-   "var_dia": 1.28,
-   "var_semana": -0.19,
-   "var_mes": -11.68
-  },
-  {
-   "ticker": "BRSR6",
-   "nome": "BCO ESTADO DO RIO GRANDE DO SUL S.A.",
-   "tipo": "acao",
-   "preco": 12.06,
-   "var_dia": 1.34,
-   "var_semana": 6.26,
-   "var_mes": -7.33
-  },
-  {
-   "ticker": "BTCI11",
-   "nome": "FII FUNDO",
-   "tipo": "fii",
-   "preco": 7.89,
-   "var_dia": 1.41,
-   "var_semana": 6.05,
-   "var_mes": -2.68
+   "preco": 47.31,
+   "var_dia": 0.04,
+   "var_semana": -0.69,
+   "var_mes": -4.99
   },
   {
    "ticker": "CYRE3",
    "nome": "CYRELA BRAZIL REALTY S.A.EMPREEND E PART",
    "tipo": "acao",
-   "preco": 20.05,
-   "var_dia": 1.42,
-   "var_semana": 0.55,
-   "var_mes": -4.52
-  },
-  {
-   "ticker": "CEAB3",
-   "nome": "CEA MODAS S.A.",
-   "tipo": "acao",
-   "preco": 6.94,
-   "var_dia": 1.46,
-   "var_semana": -2.84,
-   "var_mes": -10.07
-  },
-  {
-   "ticker": "CXSE3",
-   "nome": "CAIXA SEGURIDADE PARTICIPAÇÕES S.A.",
-   "tipo": "acao",
-   "preco": 19.25,
-   "var_dia": 1.48,
-   "var_semana": 3.22,
-   "var_mes": -8.64
-  },
-  {
-   "ticker": "LREN3",
-   "nome": "LOJAS RENNER S.A.",
-   "tipo": "acao",
-   "preco": 8.58,
-   "var_dia": 1.54,
-   "var_semana": -1.85,
-   "var_mes": -12.33
-  },
-  {
-   "ticker": "RADL3",
-   "nome": "RAIA DROGASIL S.A.",
-   "tipo": "acao",
-   "preco": 16.04,
-   "var_dia": 1.65,
-   "var_semana": 0.38,
-   "var_mes": -7.68
-  },
-  {
-   "ticker": "ISAE4",
-   "nome": "ISA ENERGIA BRASIL S.A",
-   "tipo": "acao",
-   "preco": 26.08,
-   "var_dia": 1.68,
-   "var_semana": 0.62,
-   "var_mes": -2.97
-  },
-  {
-   "ticker": "VIVA3",
-   "nome": "VIVARA PARTICIPAÇOES S.A",
-   "tipo": "acao",
-   "preco": 14.1,
-   "var_dia": 1.73,
-   "var_semana": -1.33,
-   "var_mes": -14.75
-  },
-  {
-   "ticker": "GARE11",
-   "nome": "FII GUARDIAN",
-   "tipo": "fii",
-   "preco": 8.15,
-   "var_dia": 1.75,
-   "var_semana": 4.09,
-   "var_mes": 0.77
-  },
-  {
-   "ticker": "ECOR3",
-   "nome": "ECORODOVIAS INFRAESTRUTURA E LOGÍSTICA S.A.",
-   "tipo": "acao",
-   "preco": 6.92,
-   "var_dia": 1.76,
-   "var_semana": 3.28,
-   "var_mes": -6.61
-  },
-  {
-   "ticker": "COGN3",
-   "nome": "COGNA EDUCAÇÃO S.A.",
-   "tipo": "acao",
-   "preco": 1.71,
-   "var_dia": 1.79,
-   "var_semana": -1.72,
-   "var_mes": -6.56
-  },
-  {
-   "ticker": "KLBN4",
-   "nome": "KLABIN S.A.",
-   "tipo": "acao",
-   "preco": 2.84,
-   "var_dia": 1.79,
-   "var_semana": 2.9,
-   "var_mes": -16.72
-  },
-  {
-   "ticker": "SNME11",
-   "nome": "FII SNME",
-   "tipo": "fii",
-   "preco": 8.52,
-   "var_dia": 1.79,
-   "var_semana": 5.19,
-   "var_mes": 2.67
-  },
-  {
-   "ticker": "KLBN11",
-   "nome": "KLABIN S.A.",
-   "tipo": "acao",
-   "preco": 14.15,
-   "var_dia": 1.8,
-   "var_semana": 3.06,
-   "var_mes": -16.52
-  },
-  {
-   "ticker": "BBSE3",
-   "nome": "BB SEGURIDADE PARTICIPAÇÕES S.A.",
-   "tipo": "acao",
-   "preco": 37.52,
-   "var_dia": 1.82,
-   "var_semana": 4.66,
-   "var_mes": -0.11
+   "preco": 20.06,
+   "var_dia": 0.05,
+   "var_semana": -0.89,
+   "var_mes": -10.25
   },
   {
    "ticker": "HGBS11",
    "nome": "FII HEDGEBS",
    "tipo": "fii",
-   "preco": 18,
-   "var_dia": 1.87,
-   "var_semana": 7.53,
-   "var_mes": 7.85
+   "preco": 18.01,
+   "var_dia": 0.06,
+   "var_semana": 3.33,
+   "var_mes": 2.09
   },
   {
-   "ticker": "KNSC11",
-   "nome": "FII KINEA SC",
-   "tipo": "fii",
-   "preco": 8.63,
-   "var_dia": 1.89,
-   "var_semana": 10.64,
-   "var_mes": 4.32
-  },
-  {
-   "ticker": "CSNA3",
-   "nome": "CIA SIDERURGICA NACIONAL",
+   "ticker": "MOTV3",
+   "nome": "MOTIVA INFRAESTRUTURA DE MOBILIDADE S.A.",
    "tipo": "acao",
-   "preco": 3.2,
-   "var_dia": 1.91,
-   "var_semana": 15.52,
-   "var_mes": -14.44
+   "preco": 15.88,
+   "var_dia": 0.06,
+   "var_semana": 0.79,
+   "var_mes": -10.09
   },
   {
-   "ticker": "MRVE3",
-   "nome": "MRV ENGENHARIA E PARTICIPACOES S.A.",
+   "ticker": "ABEV3",
+   "nome": "AMBEV S.A.",
    "tipo": "acao",
-   "preco": 4.63,
-   "var_dia": 1.98,
-   "var_semana": -2.94,
-   "var_mes": -13.13
+   "preco": 15.04,
+   "var_dia": 0.07,
+   "var_semana": 0.0,
+   "var_mes": -5.18
   },
   {
-   "ticker": "PGMN3",
-   "nome": "EMPREENDIMENTOS PAGUE MENOS S.A.",
+   "ticker": "CPLE3",
+   "nome": "CIA PARANAENSE DE ENERGIA - COPEL",
    "tipo": "acao",
-   "preco": 2.37,
-   "var_dia": 2.16,
-   "var_semana": -3.72,
-   "var_mes": -4.08
+   "preco": 15.19,
+   "var_dia": 0.07,
+   "var_semana": 0.0,
+   "var_mes": -4.96
   },
   {
-   "ticker": "AZZA3",
-   "nome": "AZZAS 2154 S.A.",
+   "ticker": "ITSA4",
+   "nome": "ITAUSA S.A.",
    "tipo": "acao",
-   "preco": 14.1,
-   "var_dia": 2.17,
-   "var_semana": 1.44,
-   "var_mes": -16.77
-  },
-  {
-   "ticker": "PRIO3",
-   "nome": "PRIO S.A.",
-   "tipo": "acao",
-   "preco": 59.95,
-   "var_dia": 2.25,
-   "var_semana": 8.31,
-   "var_mes": -4.0
-  },
-  {
-   "ticker": "XPML11",
-   "nome": "FII XP MALLS",
-   "tipo": "fii",
-   "preco": 92.35,
-   "var_dia": 2.38,
-   "var_semana": 8.78,
-   "var_mes": 9.03
-  },
-  {
-   "ticker": "GGBR4",
-   "nome": "GERDAU S.A.",
-   "tipo": "acao",
-   "preco": 25.54,
-   "var_dia": 2.45,
-   "var_semana": 5.06,
-   "var_mes": -3.62
-  },
-  {
-   "ticker": "BRAV3",
-   "nome": "BRAVA ENERGIA S.A.",
-   "tipo": "acao",
-   "preco": 11.2,
-   "var_dia": 2.47,
-   "var_semana": 6.67,
-   "var_mes": -15.41
-  },
-  {
-   "ticker": "ANIM3",
-   "nome": "ANIMA HOLDING S.A.",
-   "tipo": "acao",
-   "preco": 2.88,
-   "var_dia": 2.49,
-   "var_semana": 2.86,
-   "var_mes": 5.49
-  },
-  {
-   "ticker": "BBAS3",
-   "nome": "BCO BRASIL S.A.",
-   "tipo": "acao",
-   "preco": 14.92,
-   "var_dia": 2.54,
-   "var_semana": -1.39,
-   "var_mes": -9.79
-  },
-  {
-   "ticker": "SMFT3",
-   "nome": "SMARTFIT ESCOLA DE GINÁSTICA E DANÇA S.A.",
-   "tipo": "acao",
-   "preco": 20.3,
-   "var_dia": 2.58,
-   "var_semana": 6.28,
-   "var_mes": 3.45
-  },
-  {
-   "ticker": "VGIR11",
-   "nome": "FII VALREIII",
-   "tipo": "fii",
-   "preco": 8.08,
-   "var_dia": 2.67,
-   "var_semana": 6.46,
-   "var_mes": -2.27
-  },
-  {
-   "ticker": "CMIN3",
-   "nome": "CSN MINERAÇÃO S.A.",
-   "tipo": "acao",
-   "preco": 4.91,
-   "var_dia": 2.72,
-   "var_semana": 0.2,
-   "var_mes": -3.16
-  },
-  {
-   "ticker": "GOAU4",
-   "nome": "METALURGICA GERDAU S.A.",
-   "tipo": "acao",
-   "preco": 11.59,
-   "var_dia": 2.75,
-   "var_semana": 5.94,
-   "var_mes": -2.93
-  },
-  {
-   "ticker": "YDUQ3",
-   "nome": "YDUQS PARTICIPACOES S.A.",
-   "tipo": "acao",
-   "preco": 10.01,
-   "var_dia": 2.88,
-   "var_semana": 2.04,
-   "var_mes": -2.74
-  },
-  {
-   "ticker": "USIM5",
-   "nome": "USINAS SID DE MINAS GERAIS S.A.-USIMINAS",
-   "tipo": "acao",
-   "preco": 4.62,
-   "var_dia": 2.9,
-   "var_semana": 2.9,
-   "var_mes": -10.29
-  },
-  {
-   "ticker": "SIMH3",
-   "nome": "SIMPAR S.A.",
-   "tipo": "acao",
-   "preco": 5.6,
-   "var_dia": 3.13,
-   "var_semana": 6.46,
-   "var_mes": -18.25
-  },
-  {
-   "ticker": "CSAN3",
-   "nome": "COSAN S.A.",
-   "tipo": "acao",
-   "preco": 3.24,
-   "var_dia": 3.85,
-   "var_semana": 0.93,
-   "var_mes": -15.62
-  },
-  {
-   "ticker": "UGPA3",
-   "nome": "ULTRAPAR PARTICIPACOES S.A.",
-   "tipo": "acao",
-   "preco": 33.17,
-   "var_dia": 3.85,
-   "var_semana": 5.13,
-   "var_mes": 0.76
-  },
-  {
-   "ticker": "VBBR3",
-   "nome": "VIBRA ENERGIA S.A.",
-   "tipo": "acao",
-   "preco": 33.68,
-   "var_dia": 3.95,
-   "var_semana": 5.48,
-   "var_mes": -4.32
+   "preco": 12.91,
+   "var_dia": 0.08,
+   "var_semana": 0.16,
+   "var_mes": -8.25
   },
   {
    "ticker": "ASAI3",
    "nome": "SENDAS DISTRIBUIDORA S.A.",
    "tipo": "acao",
-   "preco": 10.28,
-   "var_dia": 4.26,
-   "var_semana": -6.46,
-   "var_mes": -1.54
+   "preco": 10.29,
+   "var_dia": 0.1,
+   "var_semana": -0.68,
+   "var_mes": -4.98
   },
   {
-   "ticker": "HAPV3",
-   "nome": "HAPVIDA PARTICIPACOES E INVESTIMENTOS SA",
+   "ticker": "EMBJ3",
+   "nome": "EMBRAER S.A.",
    "tipo": "acao",
-   "preco": 5.25,
-   "var_dia": 6.71,
-   "var_semana": -6.75,
-   "var_mes": -19.23
+   "preco": 114.63,
+   "var_dia": 0.1,
+   "var_semana": 2.78,
+   "var_mes": 12.58
   },
   {
-   "ticker": "EMET11",
-   "nome": "FII EMET",
+   "ticker": "BBSE3",
+   "nome": "BB SEGURIDADE PARTICIPAÇÕES S.A.",
+   "tipo": "acao",
+   "preco": 37.57,
+   "var_dia": 0.13,
+   "var_semana": 4.36,
+   "var_mes": 0.62
+  },
+  {
+   "ticker": "ITUB4",
+   "nome": "ITAU UNIBANCO HOLDING S.A.",
+   "tipo": "acao",
+   "preco": 39.37,
+   "var_dia": 0.13,
+   "var_semana": 0.51,
+   "var_mes": -7.83
+  },
+  {
+   "ticker": "HFOF11",
+   "nome": "FII HTOPFOF3",
    "tipo": "fii",
-   "preco": 10.33,
-   "var_dia": 9.89,
-   "var_semana": 9.43,
-   "var_mes": 4.83
+   "preco": 5.56,
+   "var_dia": 0.18,
+   "var_semana": 0.0,
+   "var_mes": -6.39
+  },
+  {
+   "ticker": "SANB11",
+   "nome": "BCO SANTANDER (BRASIL) S.A.",
+   "tipo": "acao",
+   "preco": 27.35,
+   "var_dia": 0.18,
+   "var_semana": 3.6,
+   "var_mes": -1.12
+  },
+  {
+   "ticker": "CMIN3",
+   "nome": "CSN MINERAÇÃO S.A.",
+   "tipo": "acao",
+   "preco": 4.92,
+   "var_dia": 0.2,
+   "var_semana": -1.4,
+   "var_mes": -5.57
+  },
+  {
+   "ticker": "B3SA3",
+   "nome": "B3 S.A. - BRASIL. BOLSA. BALCÃO",
+   "tipo": "acao",
+   "preco": 15.4,
+   "var_dia": 0.26,
+   "var_semana": 0.0,
+   "var_mes": -10.62
+  },
+  {
+   "ticker": "RBRX11",
+   "nome": "FII RBRX PAX",
+   "tipo": "fii",
+   "preco": 6.42,
+   "var_dia": 0.31,
+   "var_semana": 2.72,
+   "var_mes": -4.18
+  },
+  {
+   "ticker": "POMO4",
+   "nome": "MARCOPOLO S.A.",
+   "tipo": "acao",
+   "preco": 3.09,
+   "var_dia": 0.32,
+   "var_semana": 2.67,
+   "var_mes": -16.07
+  },
+  {
+   "ticker": "SBSP3",
+   "nome": "CIA SANEAMENTO BASICO EST SAO PAULO",
+   "tipo": "acao",
+   "preco": 27.6,
+   "var_dia": 0.33,
+   "var_semana": -1.15,
+   "var_mes": -7.85
+  },
+  {
+   "ticker": "DIRR3",
+   "nome": "DIRECIONAL ENGENHARIA S.A.",
+   "tipo": "acao",
+   "preco": 8.85,
+   "var_dia": 0.34,
+   "var_semana": -0.51,
+   "var_mes": -9.56
+  },
+  {
+   "ticker": "BBDC3",
+   "nome": "BCO BRADESCO S.A.",
+   "tipo": "acao",
+   "preco": 12.95,
+   "var_dia": 0.39,
+   "var_semana": 1.27,
+   "var_mes": -8.76
+  },
+  {
+   "ticker": "ECOR3",
+   "nome": "ECORODOVIAS INFRAESTRUTURA E LOGÍSTICA S.A.",
+   "tipo": "acao",
+   "preco": 6.95,
+   "var_dia": 0.43,
+   "var_semana": 0.72,
+   "var_mes": -9.97
+  },
+  {
+   "ticker": "TOTS3",
+   "nome": "TOTVS S.A.",
+   "tipo": "acao",
+   "preco": 31.56,
+   "var_dia": 0.45,
+   "var_semana": -0.75,
+   "var_mes": -15.35
+  },
+  {
+   "ticker": "SUZB3",
+   "nome": "SUZANO S.A.",
+   "tipo": "acao",
+   "preco": 48.72,
+   "var_dia": 0.47,
+   "var_semana": 1.78,
+   "var_mes": -4.89
+  },
+  {
+   "ticker": "CBAV3",
+   "nome": "COMPANHIA BRASILEIRA DE ALUMÍNIO",
+   "tipo": "acao",
+   "preco": 11.54,
+   "var_dia": 0.52,
+   "var_semana": 0.61,
+   "var_mes": 1.67
+  },
+  {
+   "ticker": "CMIG4",
+   "nome": "CIA ENERGETICA DE MINAS GERAIS - CEMIG",
+   "tipo": "acao",
+   "preco": 10.95,
+   "var_dia": 0.55,
+   "var_semana": -1.6,
+   "var_mes": -1.6
+  },
+  {
+   "ticker": "MOVI3",
+   "nome": "MOVIDA PARTICIPACOES SA",
+   "tipo": "acao",
+   "preco": 5.53,
+   "var_dia": 0.55,
+   "var_semana": -1.17,
+   "var_mes": -19.58
+  },
+  {
+   "ticker": "VGIR11",
+   "nome": "FII VALREIII",
+   "tipo": "fii",
+   "preco": 8.13,
+   "var_dia": 0.62,
+   "var_semana": 4.63,
+   "var_mes": -4.18
+  },
+  {
+   "ticker": "ALPA4",
+   "nome": "ALPARGATAS S.A.",
+   "tipo": "acao",
+   "preco": 9.64,
+   "var_dia": 0.63,
+   "var_semana": -7.75,
+   "var_mes": -29.58
+  },
+  {
+   "ticker": "RDOR3",
+   "nome": "REDE DOR SÃO LUIZ S.A.",
+   "tipo": "acao",
+   "preco": 36.98,
+   "var_dia": 0.68,
+   "var_semana": 0.35,
+   "var_mes": -6.15
+  },
+  {
+   "ticker": "TFCO4",
+   "nome": "TRACK & FIELD CO S.A.",
+   "tipo": "acao",
+   "preco": 8.91,
+   "var_dia": 0.68,
+   "var_semana": -1.33,
+   "var_mes": -14.33
+  },
+  {
+   "ticker": "ENEV3",
+   "nome": "ENEVA S.A",
+   "tipo": "acao",
+   "preco": 26.85,
+   "var_dia": 0.71,
+   "var_semana": -2.15,
+   "var_mes": -8.61
+  },
+  {
+   "ticker": "VAMO3",
+   "nome": "VAMOS LOCAÇÃO DE CAMINHÕES. MÁQUINAS E EQUIP. S.A.",
+   "tipo": "acao",
+   "preco": 2.77,
+   "var_dia": 0.73,
+   "var_semana": 7.21,
+   "var_mes": -11.52
+  },
+  {
+   "ticker": "MGLU3",
+   "nome": "MAGAZINE LUIZA S.A.",
+   "tipo": "acao",
+   "preco": 8.14,
+   "var_dia": 0.74,
+   "var_semana": -7.81,
+   "var_mes": -23.14
+  },
+  {
+   "ticker": "TEPP11",
+   "nome": "FII TEL PROP",
+   "tipo": "fii",
+   "preco": 6.43,
+   "var_dia": 0.78,
+   "var_semana": -4.46,
+   "var_mes": -6.96
+  },
+  {
+   "ticker": "RBVA11",
+   "nome": "FII RIOB VA",
+   "tipo": "fii",
+   "preco": 7.68,
+   "var_dia": 0.79,
+   "var_semana": 2.26,
+   "var_mes": -4.72
+  },
+  {
+   "ticker": "CURY3",
+   "nome": "CURY CONSTRUTORA E INCORPORADORA S.A.",
+   "tipo": "acao",
+   "preco": 26.81,
+   "var_dia": 0.83,
+   "var_semana": -0.52,
+   "var_mes": -9.24
+  },
+  {
+   "ticker": "AUAU3",
+   "nome": "UNIÃO PET PARTICIPAÇÕES S.A.",
+   "tipo": "acao",
+   "preco": 4.88,
+   "var_dia": 1.04,
+   "var_semana": 3.57,
+   "var_mes": 7.56
+  },
+  {
+   "ticker": "RAIL3",
+   "nome": "RUMO S.A.",
+   "tipo": "acao",
+   "preco": 16,
+   "var_dia": 1.2,
+   "var_semana": 1.33,
+   "var_mes": -10.11
+  },
+  {
+   "ticker": "SBFG3",
+   "nome": "GRUPO SBF SA",
+   "tipo": "acao",
+   "preco": 3.76,
+   "var_dia": 1.35,
+   "var_semana": -3.09,
+   "var_mes": -25.69
+  },
+  {
+   "ticker": "MRVE3",
+   "nome": "MRV ENGENHARIA E PARTICIPACOES S.A.",
+   "tipo": "acao",
+   "preco": 4.7,
+   "var_dia": 1.51,
+   "var_semana": -4.28,
+   "var_mes": -20.61
+  },
+  {
+   "ticker": "AZZA3",
+   "nome": "AZZAS 2154 S.A.",
+   "tipo": "acao",
+   "preco": 14.51,
+   "var_dia": 2.91,
+   "var_semana": 3.2,
+   "var_mes": -11.9
+  },
+  {
+   "ticker": "AZEV3",
+   "nome": "AZEVEDO E TRAVASSOS S.A.",
+   "tipo": "acao",
+   "preco": 10.38,
+   "var_dia": 3.28,
+   "var_semana": -27.16,
+   "var_mes": -36.12
+  },
+  {
+   "ticker": "MLAS3",
+   "nome": "GRUPO MULTI S.A.",
+   "tipo": "acao",
+   "preco": 2.2,
+   "var_dia": 3.29,
+   "var_semana": 4.27,
+   "var_mes": -1.79
+  },
+  {
+   "ticker": "BEEF3",
+   "nome": "MINERVA S.A.",
+   "tipo": "acao",
+   "preco": 3.77,
+   "var_dia": 4.14,
+   "var_semana": -2.33,
+   "var_mes": -3.08
+  },
+  {
+   "ticker": "MBRF3",
+   "nome": "MARFRIG GLOBAL FOODS S.A.",
+   "tipo": "acao",
+   "preco": 19.84,
+   "var_dia": 7.01,
+   "var_semana": 4.92,
+   "var_mes": 8.3
   }
  ],
  "erros": []
